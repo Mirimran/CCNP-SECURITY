@@ -1,0 +1,438 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10201
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        slot1 = PA-GE
+        g1/0 = SW2 3
+        slot2 = PA-GE
+        g2/0 = SW5 1
+        x = -831.171572875
+        y = -500.362481734
+        z = 1.0
+    [[ROUTER R6]]
+        console = 2106
+        aux = 2506
+        cnfg = configs\R6.cfg
+        slot1 = PA-GE
+        g1/0 = SW5 2
+        slot2 = PA-GE
+        g2/0 = SW3 1
+        x = -628.154328933
+        y = -510.232539419
+        z = 1.0
+    [[ETHSW SW3]]
+        1 = access 1 R6 g2/0
+        2 = access 1 R7 g1/0
+        3 = access 1 R8 g1/0
+        x = -429.399494937
+        y = -511.374675043
+        z = 1.0
+    [[ETHSW SW5]]
+        1 = access 1 R5 g2/0
+        2 = access 1 R6 g1/0
+        3 = access 1 R13 g1/0
+        4 = access 1 R12 g1/0
+        x = -722.085786438
+        y = -339.8355698
+        z = 1.0
+[127.0.0.1:7203]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10301
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R7]]
+        console = 2107
+        aux = 2507
+        cnfg = configs\R7.cfg
+        slot1 = PA-GE
+        g1/0 = SW3 2
+        slot2 = PA-8T
+        s2/0 = R9 s2/0
+        x = -280.443650814
+        y = -524.651803616
+        z = 1.0
+    [[ROUTER R8]]
+        console = 2108
+        aux = 2508
+        cnfg = configs\R8.cfg
+        slot1 = PA-GE
+        g1/0 = SW3 3
+        x = -237.431457505
+        y = -354.865007051
+        z = 1.0
+        hx = 1.49999999999
+        hy = -25.0
+[127.0.0.1:7200]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10001
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-GE
+        g1/0 = SW1 1
+        x = -1634.70562748
+        y = -487.320851174
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-GE
+        g1/0 = SW1 2
+        x = -1636.04877324
+        y = -238.225396744
+        z = 1.0
+    [[ETHSW SW1]]
+        1 = access 1 R1 g1/0
+        2 = access 1 R2 g1/0
+        3 = access 1 R3 g1/0
+        x = -1428.98023074
+        y = -352.13708499
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10101
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = PA-GE
+        g1/0 = SW2 2
+        x = -1291.17871555
+        y = -610.788888605
+        z = 1.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = PA-GE
+        g1/0 = SW1 3
+        slot2 = PA-GE
+        g2/0 = SW2 1
+        x = -1212.05382387
+        y = -369.450793489
+        z = 1.0
+    [[ETHSW SW2]]
+        1 = access 1 R3 g2/0
+        2 = access 1 R4 g1/0
+        3 = access 1 R5 g1/0
+        x = -1050.31118318
+        y = -479.806132548
+        z = 1.0
+[127.0.0.1:7206]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10601
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R14]]
+        console = 2114
+        aux = 2514
+        cnfg = configs\R14.cfg
+        slot1 = PA-GE
+        g1/0 = SW6 3
+        slot2 = PA-GE
+        g2/0 = SW7 1
+        x = -1035.74011537
+        y = 138.088311755
+        z = 1.0
+    [[ROUTER R13]]
+        console = 2113
+        aux = 2513
+        cnfg = configs\R13.cfg
+        slot1 = PA-GE
+        g1/0 = SW5 3
+        slot2 = PA-GE
+        g2/0 = SW9 1
+        x = -563.61522369
+        y = -217.592929113
+        z = 1.0
+    [[ETHSW SW9]]
+        1 = access 1 R13 g2/0
+        2 = access 1 R20 g1/0
+        3 = access 1 R21 g1/0
+        x = -477.166955517
+        y = -8.86291501028
+        z = 1.0
+    [[ETHSW SW7]]
+        1 = access 1 R14 g2/0
+        2 = access 1 R17 g1/0
+        3 = access 1 R16 g1/0
+        x = -1046.5904038
+        y = 274.556349186
+        z = 1.0
+[127.0.0.1:7207]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10701
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R16]]
+        console = 2116
+        aux = 2516
+        cnfg = configs\R16.cfg
+        slot1 = PA-GE
+        g1/0 = SW7 3
+        x = -925.818325857
+        y = 392.083261121
+        z = 1.0
+    [[ROUTER R15]]
+        console = 2115
+        aux = 2515
+        cnfg = configs\R15.cfg
+        slot1 = PA-GE
+        g1/0 = SW6 2
+        x = -794.639610307
+        y = 143.058874503
+        z = 1.0
+[127.0.0.1:7204]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10401
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R10]]
+        console = 2110
+        aux = 2510
+        cnfg = configs\R10.cfg
+        slot1 = PA-GE
+        g1/0 = SW4 2
+        x = 497.22748879
+        y = -639.333044483
+        z = 1.0
+    [[ROUTER R9]]
+        console = 2109
+        aux = 2509
+        cnfg = configs\R9.cfg
+        slot1 = PA-GE
+        g1/0 = SW4 1
+        slot2 = PA-8T
+        s2/0 = R7 s2/0
+        x = 50.3797256765
+        y = -517.166522241
+        z = 1.0
+    [[ETHSW SW4]]
+        1 = access 1 R9 g1/0
+        2 = access 1 R10 g1/0
+        3 = access 1 R11 g1/0
+        x = 307.602597104
+        y = -509.048773235
+        z = 1.0
+[127.0.0.1:7205]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10501
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R12]]
+        console = 2112
+        aux = 2512
+        cnfg = configs\R12.cfg
+        slot1 = PA-GE
+        g1/0 = SW5 4
+        slot2 = PA-GE
+        g2/0 = SW6 1
+        x = -910.367532368
+        y = -189.793939239
+        z = 1.0
+    [[ROUTER R11]]
+        console = 2111
+        aux = 2511
+        cnfg = configs\R11.cfg
+        slot1 = PA-GE
+        g1/0 = SW4 3
+        x = 526.31074991
+        y = -392.923881554
+        z = 1.0
+    [[ETHSW SW6]]
+        1 = access 1 R12 g2/0
+        2 = access 1 R15 g1/0
+        3 = access 1 R14 g1/0
+        x = -933.524386618
+        y = -2.92388155408
+        z = 1.0
+[127.0.0.1:7208]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10801
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R17]]
+        console = 2117
+        aux = 2517
+        cnfg = configs\R17.cfg
+        slot1 = PA-GE
+        g1/0 = SW7 2
+        slot2 = PA-GE
+        g2/0 = SW8 1
+        x = -1143.06096654
+        y = 375.556349186
+        z = 1.0
+    [[ROUTER R18]]
+        console = 2118
+        aux = 2518
+        cnfg = configs\R18.cfg
+        slot1 = PA-GE
+        g1/0 = SW8 2
+        x = -1630.5067094
+        y = 236.372583002
+        z = 1.0
+        hx = 6.34314575051
+        hy = -20.7573593129
+    [[ETHSW SW8]]
+        1 = access 1 R17 g2/0
+        2 = access 1 R18 g1/0
+        3 = access 1 R19 g1/0
+        x = -1361.65642097
+        y = 377.071067812
+        z = 1.0
+[127.0.0.1:7209]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10901
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R19]]
+        console = 2119
+        aux = 2519
+        cnfg = configs\R19.cfg
+        slot1 = PA-GE
+        g1/0 = SW8 3
+        x = -1635.16356365
+        y = 448.74011537
+        z = 1.0
+    [[ROUTER R20]]
+        console = 2120
+        aux = 2520
+        cnfg = configs\R20.cfg
+        slot1 = PA-GE
+        g1/0 = SW9 2
+        x = -554.364573776
+        y = 164.906637612
+        z = 1.0
+[127.0.0.1:7210]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 11001
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R22]]
+        console = 2122
+        aux = 2522
+        cnfg = configs\R22.cfg
+        slot1 = PA-8T
+        s1/0 = R21 s2/0
+        x = -278.483189333
+        y = 372.428498912
+        z = 1.0
+        hx = 1.99999999999
+        hy = -59.0
+    [[ROUTER R21]]
+        console = 2121
+        aux = 2521
+        cnfg = configs\R21.cfg
+        slot1 = PA-GE
+        g1/0 = SW9 3
+        slot2 = PA-8T
+        s2/0 = R22 s1/0
+        x = -279.002092041
+        y = 174.806132548
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    m11 = 0.5
+    m22 = 0.5
+    [[NOTE 1]]
+        text = "AREA 123"
+        x = -1046.0
+        y = -12.5000000001
+    [[NOTE 2]]
+        text = "E-136"
+        x = -1356.04163056
+        y = 321.056349186
+    [[NOTE 3]]
+        text = "BDR"
+        x = -1222.31284195
+        y = -660.729580827
+    [[NOTE 4]]
+        text = "AREA 121"
+        x = -436.0
+        y = -576.5
+    [[NOTE 5]]
+        text = "AREA 122"
+        x = -374.0
+        y = -16.5000000001
+    [[NOTE 6]]
+        text = "E-134"
+        x = 296.0
+        y = -566.5
+    [[NOTE 7]]
+        text = "AREA 0"
+        x = -638.0
+        y = -340.5
+    [[NOTE 8]]
+        text = "AREA  124"
+        x = -1042.0
+        y = -552.5
+    [[NOTE 9]]
+        text = "RIP "
+        x = -1406.0
+        y = -408.5
+    [[NOTE 10]]
+        text = "DR"
+        x = -572.07907704
+        y = -536.420922961
+    [[NOTE 11]]
+        text = "DR"
+        x = -843.303607231
+        y = -541.935641587
+    [[NOTE 12]]
+        text = "BDR"
+        x = -180.338961669
+        y = -320.632034356
+    [[NOTE 13]]
+        text = "E-135"
+        x = -958.0
+        y = 263.5
+    [[PIXMAP 1]]
+        path = C:\Users\user\Desktop\CCNP\Final Lab.png
+        x = -55.5219356395
+        y = -268.790188433

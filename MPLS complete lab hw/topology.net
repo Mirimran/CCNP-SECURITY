@@ -1,0 +1,533 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10201
+    [[7200]]
+        image = D:\gns\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R4 f2/1
+        f1/1 = R6 f1/0
+        x = -942.675080826
+        y = -418.172768304
+        z = 1.0
+    [[ROUTER R6]]
+        console = 2106
+        aux = 2506
+        cnfg = configs\R6.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f1/1
+        f1/1 = R7 f1/0
+        x = -341.253534168
+        y = -415.783178034
+        z = 1.0
+[127.0.0.1:7203]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10301
+    [[7200]]
+        image = D:\gns\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R7]]
+        console = 2107
+        aux = 2507
+        cnfg = configs\R7.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R6 f1/1
+        f1/1 = R8 f1/0
+        slot2 = PA-2FE-TX
+        f2/0 = R9 f1/0
+        f2/1 = R10 f1/0
+        x = -352.191184997
+        y = 156.435037123
+        z = 1.0
+    [[ROUTER R8]]
+        console = 2108
+        aux = 2508
+        cnfg = configs\R8.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R7 f1/1
+        f1/1 = R11 f1/0
+        x = 12.6023833417
+        y = -78.1313431027
+        z = 1.0
+[127.0.0.1:7200]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10001
+    [[7200]]
+        image = D:\gns\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R4 f1/0
+        x = -1429.92510704
+        y = -238.977705423
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R4 f1/1
+        x = -1426.53647231
+        y = 129.485556962
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10101
+    [[7200]]
+        image = D:\gns\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R1 f1/0
+        f1/1 = R2 f1/0
+        slot2 = PA-2FE-TX
+        f2/0 = R3 f1/0
+        f2/1 = R5 f1/0
+        x = -937.15902909
+        y = 159.717623522
+        z = 1.0
+        hx = 11.5
+        hy = 43.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R4 f2/0
+        x = -1404.21867538
+        y = 406.871261201
+        z = 1.0
+[127.0.0.1:7206]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10601
+    [[7200]]
+        image = D:\gns\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R14]]
+        console = 2114
+        aux = 2514
+        cnfg = configs\R14.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R13 f1/1
+        x = 1463.78132462
+        y = 141.173327952
+        z = 1.0
+    [[ROUTER R13]]
+        console = 2113
+        aux = 2513
+        cnfg = configs\R13.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R12 f1/1
+        f1/1 = R14 f1/0
+        slot2 = PA-2FE-TX
+        f2/0 = R15 f1/0
+        x = 1096.84097091
+        y = 126.326965632
+        z = 1.0
+[127.0.0.1:7207]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10701
+    [[7200]]
+        image = D:\gns\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R15]]
+        console = 2115
+        aux = 2515
+        cnfg = configs\R15.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R13 f2/0
+        x = 1465.46352769
+        y = 350.559032191
+        z = 1.0
+[127.0.0.1:7204]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10401
+    [[7200]]
+        image = D:\gns\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R9]]
+        console = 2109
+        aux = 2509
+        cnfg = configs\R9.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R7 f2/0
+        f1/1 = R11 f2/0
+        x = 28.6023833417
+        y = 118.175932256
+        z = 1.0
+    [[ROUTER R10]]
+        console = 2110
+        aux = 2510
+        cnfg = configs\R10.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R7 f2/1
+        x = 31.8088150033
+        y = 313.60955203
+        z = 1.0
+[127.0.0.1:7205]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10501
+    [[7200]]
+        image = D:\gns\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R12]]
+        console = 2112
+        aux = 2512
+        cnfg = configs\R12.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R11 f1/1
+        f1/1 = R13 f1/0
+        x = 797.952336172
+        y = -238.853710355
+        z = 1.0
+    [[ROUTER R11]]
+        console = 2111
+        aux = 2511
+        cnfg = configs\R11.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R8 f1/1
+        f1/1 = R12 f1/0
+        slot2 = PA-2FE-TX
+        f2/0 = R9 f1/1
+        x = 541.574892956
+        y = 135.685631563
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    m11 = 0.5
+    m22 = 0.5
+    [[NOTE 1]]
+        text = "172.3.0.0/16"
+        x = 144.0
+        y = 339.5
+    [[NOTE 2]]
+        text = "jammu1\njammu2"
+        x = 376.0
+        y = 211.5
+    [[NOTE 3]]
+        text = "del1\ndel2\ndel3"
+        x = -390.0
+        y = 279.5
+    [[NOTE 4]]
+        text = "pune1\npune2\npune3"
+        x = -994.0
+        y = 319.5
+    [[NOTE 5]]
+        text = "34.0.0.0/8"
+        x = 1230.0
+        y = 269.5
+    [[NOTE 6]]
+        text = "33.0.0.0/8"
+        x = 1248.0
+        y = 105.5
+    [[NOTE 7]]
+        text = "32.0.0.0/8"
+        x = 1004.0
+        y = -90.5
+    [[NOTE 8]]
+        text = "31.0.0.0/8"
+        x = 606.0
+        y = -12.5
+    [[NOTE 9]]
+        text = "30.0.0.0/8"
+        x = -170.0
+        y = 275.5
+    [[NOTE 10]]
+        text = "29.0.0.0/8"
+        x = 196.0
+        y = 99.5
+    [[NOTE 11]]
+        text = "28.0.0.0/8"
+        x = -174.0
+        y = 119.5
+    [[NOTE 12]]
+        text = "27.0.0.0/8"
+        x = 208.0
+        y = -42.5
+    [[NOTE 13]]
+        text = "26.0.0.0/8"
+        x = -212.0
+        y = 5.5
+    [[NOTE 14]]
+        text = "25.0.0.0/8"
+        x = -424.0
+        y = -118.5
+    [[NOTE 15]]
+        text = "24.0.0.0/8"
+        x = -678.0
+        y = -314.5
+    [[NOTE 16]]
+        text = "22.0.0.0"
+        x = -1198.0
+        y = 335.5
+    [[NOTE 17]]
+        text = "21.0.0.0"
+        x = -1230.0
+        y = 159.5
+    [[NOTE 18]]
+        text = "20.0.0.0"
+        x = -1250.0
+        y = -68.5
+    [[NOTE 19]]
+        text = "23.0.0.0"
+        x = -890.0
+        y = -16.5
+    [[NOTE 20]]
+        text = "180.3.0.0/16"
+        x = 1520.0
+        y = 397.5
+    [[NOTE 21]]
+        text = "190.3.0.0/16"
+        x = 1544.54415588
+        y = 130.387301628
+    [[NOTE 22]]
+        text = "13.0.0.0/8"
+        x = 1016.81955135
+        y = 203.288888605
+    [[NOTE 23]]
+        text = "12.0.0.0/8"
+        x = 865.498700172
+        y = -266.230014102
+    [[NOTE 24]]
+        text = "11.0.0.0/8"
+        x = 564.271211387
+        y = 206.11731573
+    [[NOTE 25]]
+        text = "7.0..0.0/8"
+        x = -384.0
+        y = 211.5
+    [[NOTE 26]]
+        text = "4.0.0.0/8"
+        x = -896.0
+        y = 205.5
+    [[NOTE 27]]
+        text = "5.0.0.0/8"
+        x = -1039.81623382
+        y = -421.931457505
+    [[NOTE 28]]
+        text = "6.0.0.0/8"
+        x = -280.0
+        y = -424.5
+    [[NOTE 29]]
+        text = "4.0.0.0/8"
+        x = -648.0
+        y = 1055.5
+    [[NOTE 30]]
+        text = "E-133"
+        x = -1138.0
+        y = 321.5
+    [[NOTE 31]]
+        text = "E-132"
+        x = -1190.0
+        y = 113.5
+    [[NOTE 32]]
+        text = "E-131"
+        x = -1182.0
+        y = -120.5
+    [[NOTE 33]]
+        text = "180.0.0.0/16"
+        x = -1562.0
+        y = 117.5
+    [[NOTE 34]]
+        text = "ASN-112"
+        x = 768.0
+        y = -454.5
+    [[NOTE 35]]
+        text = "190.0.0.0/16"
+        x = -1556.0
+        y = -240.5
+    [[NOTE 36]]
+        text = "172.0.0.0/16"
+        x = -1546.0
+        y = 415.5
+    [[NOTE 37]]
+        text = "ASN-112"
+        x = 112.0
+        y = 1013.5
+    [[NOTE 38]]
+        text = "ASN-111"
+        x = -746.0
+        y = -450.5
+    [[NOTE 39]]
+        text = "f1/0"
+        x = -54.2765339327
+        y = -28.5300317872
+        interface = R15 f1/0
+    [[NOTE 40]]
+        text = "f1/0"
+        x = -44.2289593186
+        y = -38.6288956539
+        interface = R14 f1/0
+    [[NOTE 41]]
+        text = "f2/0"
+        x = 56.2765339327
+        y = 54.5300317872
+        interface = R13 f2/0
+    [[NOTE 42]]
+        text = "f1/1"
+        x = 72.2289593186
+        y = -21.3711043461
+        interface = R13 f1/1
+    [[NOTE 43]]
+        text = "f1/0"
+        x = -19.6368894834
+        y = -56.9783449329
+        interface = R13 f1/0
+    [[NOTE 44]]
+        text = "f1/1"
+        x = 55.6368894834
+        y = 54.9783449329
+        interface = R12 f1/1
+    [[NOTE 45]]
+        text = "f1/0"
+        x = 6.8494296012
+        y = 52.2679313435
+        interface = R12 f1/0
+    [[NOTE 46]]
+        text = "f2/0"
+        x = -82.853813518
+        y = -2.5833425584
+        interface = R11 f2/0
+    [[NOTE 47]]
+        text = "f1/1"
+        x = 47.1505703988
+        y = -45.2679313435
+        interface = R11 f1/1
+    [[NOTE 48]]
+        text = "f1/0"
+        x = -72.3890480139
+        y = -46.2147489819
+        interface = R11 f1/0
+    [[NOTE 49]]
+        text = "f1/0"
+        x = -55.4352314026
+        y = -6.50678383687
+        interface = R10 f1/0
+    [[NOTE 50]]
+        text = "f1/1"
+        x = 72.853813518
+        y = 18.5833425584
+        interface = R9 f1/1
+    [[NOTE 51]]
+        text = "f1/0"
+        x = -32.6379150009
+        y = 20.6301122559
+        interface = R9 f1/0
+    [[NOTE 52]]
+        text = "f1/1"
+        x = 72.3890480139
+        y = 44.2147489819
+        interface = R8 f1/1
+    [[NOTE 53]]
+        text = "f1/0"
+        x = -31.2844155991
+        y = 51.5889396511
+        interface = R8 f1/0
+    [[NOTE 54]]
+        text = "f2/1"
+        x = 81.4352314026
+        y = 46.5067838369
+        interface = R7 f2/1
+    [[NOTE 55]]
+        text = "f2/0"
+        x = 110.637915001
+        y = 7.3698877441
+        interface = R7 f2/0
+    [[NOTE 56]]
+        text = "f1/1"
+        x = 98.2844155991
+        y = -44.5889396511
+        interface = R7 f1/1
+    [[NOTE 57]]
+        text = "f1/0"
+        x = -2.16737099567
+        y = -55.664824177
+        interface = R7 f1/0
+    [[NOTE 58]]
+        text = "f1/1"
+        x = 38.1673709957
+        y = 61.664824177
+        interface = R6 f1/1
+    [[NOTE 59]]
+        text = "f1/0"
+        x = -50.9673492139
+        y = 3.61585791779
+        interface = R6 f1/0
+    [[NOTE 60]]
+        text = "f1/1"
+        x = 72.9673492139
+        y = 20.3841420822
+        interface = R5 f1/1
+    [[NOTE 61]]
+        text = "f1/0"
+        x = 32.4040743179
+        y = 61.9955606609
+        interface = R5 f1/0
+    [[NOTE 62]]
+        text = "f2/1"
+        x = 17.5959256821
+        y = -49.9955606609
+        interface = R4 f2/1
+    [[NOTE 63]]
+        text = "f2/0"
+        x = -41.2133126995
+        y = 70.9881130009
+        interface = R4 f2/0
+    [[NOTE 64]]
+        text = "f1/1"
+        x = -82.9889580697
+        y = 11.0601954993
+        interface = R4 f1/1
+    [[NOTE 65]]
+        text = "f1/0"
+        x = -37.0323690978
+        y = -41.0189879298
+        interface = R4 f1/0
+    [[NOTE 66]]
+        text = "f1/0"
+        x = 69.2133126995
+        y = 5.01188699913
+        interface = R3 f1/0
+    [[NOTE 67]]
+        text = "f1/0"
+        x = 72.9889580697
+        y = 22.9398045007
+        interface = R2 f1/0
+    [[NOTE 68]]
+        text = "f1/0"
+        x = 67.0323690978
+        y = 43.0189879298
+        interface = R1 f1/0
+    [[SHAPE 1]]
+        type = rectangle
+        x = 506.0
+        y = -366.0
+        width = 714.0
+        height = 642.0
+    [[SHAPE 2]]
+        type = rectangle
+        x = -950.0
+        y = -420.0
+        width = 668.0
+        height = 660.0
+        z = -1.0

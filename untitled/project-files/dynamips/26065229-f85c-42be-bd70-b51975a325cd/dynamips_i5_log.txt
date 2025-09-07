@@ -1,0 +1,52 @@
+Feb 26 15:45:47.041 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Feb 26 15:45:47.041 HYPERVISOR: Started on IP = localhost, TCP port = 53066.
+Feb 26 15:45:47.539 HYPERVISOR: exec_cmd: hypervisor version 
+Feb 26 15:45:47.539 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\projects\untitled\project-files\dynamips 
+Feb 26 15:45:47.539 GENERAL: working_dir=C:\Users\user\GNS3\projects\untitled\project-files\dynamips
+Feb 26 15:45:47.539 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\projects\untitled\project-files\dynamips\d9ae92b7-fafa-4f27-922e-973f8ac5584b 
+Feb 26 15:45:47.539 GENERAL: working_dir=C:\Users\user\GNS3\projects\untitled\project-files\dynamips\d9ae92b7-fafa-4f27-922e-973f8ac5584b
+Feb 26 15:45:47.539 HYPERVISOR: exec_cmd: vm create R4 4 c7200 
+Feb 26 15:45:47.539 VM: VM R4 created.
+Feb 26 15:45:47.539 HYPERVISOR: exec_cmd: vm set_con_tcp_port R4 5004 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: c7200 get_mac_addr R4 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm get_status R4 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm slot_add_binding R4 0 0 C7200-IO-FE 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm set_disk0 R4 0 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm set_exec_area R4 64 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm set_ios R4 C:/Users/user/GNS3/images/IOS/c7200-advipservicesk9-mz.152-4.S5.image 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: c7200 set_mac_addr R4 ca04.1ac8.0000 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm set_nvram R4 512 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm set_ram R4 512 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm get_status R4 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm slot_add_binding R4 1 0 PA-POS-OC3 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm get_status R4 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm slot_add_binding R4 2 0 PA-FE-TX 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm get_status R4 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm slot_add_binding R4 3 0 PA-4T+ 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm get_status R4 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm slot_add_binding R4 4 0 PA-FE-TX 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm get_status R4 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm slot_add_binding R4 5 0 PA-FE-TX 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm get_status R4 
+Feb 26 15:45:47.555 HYPERVISOR: exec_cmd: vm slot_add_binding R4 6 0 PA-FE-TX 
+Feb 26 15:45:56.246 HYPERVISOR: exec_cmd: nio create_udp udp-073cd7b2-7344-4aab-9b84-45aee92f47ff 10014 127.0.0.1 10015 
+Feb 26 15:45:56.489 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R4 0 0 udp-073cd7b2-7344-4aab-9b84-45aee92f47ff 
+Feb 26 15:45:56.489 HYPERVISOR: exec_cmd: vm get_status R4 
+Feb 26 15:45:56.823 HYPERVISOR: exec_cmd: nio create_udp udp-d0249c8c-b1e0-4d18-b30d-543c1c2902da 10020 127.0.0.1 10021 
+Feb 26 15:45:56.823 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R4 3 0 udp-d0249c8c-b1e0-4d18-b30d-543c1c2902da 
+Feb 26 15:45:56.823 HYPERVISOR: exec_cmd: vm get_status R4 
+Feb 26 15:45:56.884 HYPERVISOR: exec_cmd: nio create_udp udp-dc08c5ab-8be0-4502-9392-07e9bd6776aa 10024 127.0.0.1 10025 
+Feb 26 15:45:56.884 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R4 2 0 udp-dc08c5ab-8be0-4502-9392-07e9bd6776aa 
+Feb 26 15:45:56.899 HYPERVISOR: exec_cmd: vm get_status R4 
+Feb 26 15:46:00.455 HYPERVISOR: exec_cmd: nio create_udp udp-31c519fc-2d5f-4f0a-977c-82626cfad0ba 10076 127.0.0.1 10077 
+Feb 26 15:46:00.464 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R4 3 1 udp-31c519fc-2d5f-4f0a-977c-82626cfad0ba 
+Feb 26 15:46:00.464 HYPERVISOR: exec_cmd: vm get_status R4 
+Feb 26 15:46:14.501 HYPERVISOR: exec_cmd: vm get_status R4 
+Feb 26 15:46:14.501 HYPERVISOR: exec_cmd: vm extract_config R4 
+Feb 26 15:46:14.692 HYPERVISOR: exec_cmd: vm get_status R4 
+Feb 26 15:46:14.692 HYPERVISOR: exec_cmd: vm extract_config R4 
+Feb 26 15:46:14.692 HYPERVISOR: exec_cmd: vm delete R4 
+Feb 26 15:46:14.692 VM: VM R4 destroyed.
+Feb 26 15:46:14.694 HYPERVISOR: exec_cmd: hypervisor stop 
+Feb 26 15:46:14.955 HYPERVISOR: Stopped.
+Feb 26 15:46:14.956 GENERAL: reset done.

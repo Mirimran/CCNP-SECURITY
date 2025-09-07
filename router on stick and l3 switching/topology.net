@@ -1,0 +1,248 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7200]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10001
+    [[3725]]
+        image = D:\gns\c3725-adventerprisek9-mz.124-15.T14.image
+        ram = 128
+        idlepc = 0x60c086a8
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        model = 3725
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        f0/0 = R1 f1/4
+        x = -499.690475583
+        y = 146.291413922
+        z = 1.0
+    [[ROUTER R1]]
+        model = 3725
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = NM-16ESW
+        f1/1 = R2 f0/0
+        f1/3 = R3 f0/0
+        f1/4 = R4 f0/0
+        f1/5 = R5 f0/0
+        f1/6 = R6 f0/0
+        f1/7 = R7 f0/0
+        f1/8 = R8 f0/0
+        symbol = EtherSwitch router
+        x = -333.269552622
+        y = -94.3873016278
+        z = 1.0
+    [[ROUTER R2]]
+        model = 3725
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        f0/0 = R1 f1/1
+        x = -338.470129473
+        y = -316.156420974
+        z = 1.0
+    [[ROUTER R3]]
+        model = 3725
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        f0/0 = R1 f1/3
+        x = -676.46717088
+        y = 147.705627485
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10101
+    [[3725]]
+        image = D:\gns\c3725-adventerprisek9-mz.124-15.T14.image
+        ram = 128
+        idlepc = 0x60c086a8
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        model = 3725
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        f0/0 = R1 f1/5
+        x = -345.541197284
+        y = 147.705627485
+        z = 1.0
+    [[ROUTER R6]]
+        model = 3725
+        console = 2106
+        aux = 2506
+        cnfg = configs\R6.cfg
+        f0/0 = R1 f1/6
+        x = -96.6396103068
+        y = 153.362481734
+        z = 1.0
+    [[ROUTER R7]]
+        model = 3725
+        console = 2107
+        aux = 2507
+        cnfg = configs\R7.cfg
+        f0/0 = R1 f1/7
+        x = 94.2792206136
+        y = 174.57568517
+        z = 1.0
+    [[ROUTER R8]]
+        model = 3725
+        console = 2108
+        aux = 2508
+        cnfg = configs\R8.cfg
+        f0/0 = R1 f1/8
+        x = 286.612265096
+        y = 146.291413922
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    m11 = 1.0
+    m22 = 1.0
+    [[NOTE 1]]
+        text = ".1\n\n\n\n"
+        x = -657.609306503
+        y = 248.342712475
+    [[NOTE 2]]
+        text = ".1\n\n\n\n"
+        x = 118.793939239
+        y = 270.568109219
+    [[NOTE 3]]
+        text = ".1\n\n\n\n"
+        x = 322.440692221
+        y = 259.455410847
+    [[NOTE 4]]
+        text = ".1\n\n\n\n"
+        x = -480.832611207
+        y = 236.827993849
+    [[NOTE 5]]
+        text = ".1\n\n\n\n"
+        x = -323.854905783
+        y = 242.685858225
+    [[NOTE 6]]
+        text = ".1\n\n\n\n"
+        x = -67.8822509939
+        y = 251.372149726
+    [[NOTE 7]]
+        text = "E-103"
+        x = 200.818325857
+        y = -174.306132548
+    [[NOTE 8]]
+        text = "E-102"
+        x = 200.818325857
+        y = -284.614790413
+    [[NOTE 9]]
+        text = "vlan  101=10.101.0.0/16\nvlan  102=10.102.0.0/16\nvlan  103=10.103.0.0/16\n\nvlan  104=10.104.0.0/16\nvlan  105=10.105.0.0/16\nvlan  106=10.106.0.0/16\n"
+        x = -74.9533188058
+        y = -278.957936164
+    [[NOTE 10]]
+        text = "VLAN 106\n"
+        x = 284.256926037
+        y = 202.283837972
+    [[NOTE 11]]
+        text = "VLAN 105\n"
+        x = 91.9238815543
+        y = 225.112265096
+    [[NOTE 12]]
+        text = "VLAn 104\n"
+        x = -101.823376491
+        y = 206.928498912
+    [[NOTE 13]]
+        text = "VLAN 103\n"
+        x = -345.068109219
+        y = 202.886868352
+    [[NOTE 14]]
+        text = "VLAN 102\n"
+        x = -500.63160108
+        y = 204.502092041
+    [[NOTE 15]]
+        text = " VLAN 101\n"
+        x = -688.722004876
+        y = 200.460461481
+    [[NOTE 16]]
+        text = "f0/0"
+        x = -45.3882111159
+        y = -26.190100649
+        interface = R8 f0/0
+    [[NOTE 17]]
+        text = "f0/0"
+        x = -43.5018028988
+        y = -32.8902874267
+        interface = R7 f0/0
+    [[NOTE 18]]
+        text = "f0/0"
+        x = -19.2033698407
+        y = -36.1047594812
+        interface = R6 f0/0
+    [[NOTE 19]]
+        text = "f0/0"
+        x = 17.7931582217
+        y = -45.9921354773
+        interface = R5 f0/0
+    [[NOTE 20]]
+        text = "f0/0"
+        x = 55.1367215057
+        y = -11.3161456501
+        interface = R4 f0/0
+    [[NOTE 21]]
+        text = "f0/0"
+        x = 65.5122432219
+        y = -1.30137422295
+        interface = R3 f0/0
+    [[NOTE 22]]
+        text = "f0/0"
+        x = -22.5662625164
+        y = 54.9268110159
+        interface = R2 f0/0
+    [[NOTE 23]]
+        text = "f1/5"
+        x = 9.70684177833
+        y = 93.4921354773
+        interface = R1 f1/5
+    [[NOTE 24]]
+        text = "f1/4"
+        x = -47.5484097511
+        y = 82.2719897728
+        interface = R1 f1/4
+    [[NOTE 25]]
+        text = "f1/3"
+        x = -56.509717905
+        y = 25.5881707874
+        interface = R1 f1/3
+    [[NOTE 26]]
+        text = "f1/8"
+        x = 138.876017807
+        y = 42.748975152
+        interface = R1 f1/8
+    [[NOTE 27]]
+        text = "f1/7"
+        x = 69.5753960276
+        y = 49.4491619298
+        interface = R1 f1/7
+    [[NOTE 28]]
+        text = "f1/6"
+        x = 67.6617392804
+        y = 76.9062746713
+        interface = R1 f1/6
+    [[NOTE 29]]
+        text = "f1/1"
+        x = -33.4850360358
+        y = -24.983160202
+        interface = R1 f1/1
+    [[SHAPE 1]]
+        type = rectangle
+        x = -85.0538238692
+        y = -208.090403796
+        width = 382.038671968
+        height = 100.0
+        fill_color = "#ff5500"
+    [[SHAPE 2]]
+        type = rectangle
+        x = -83.43860018
+        y = -299.813275223
+        width = 379.009234716
+        height = 100.0
+        fill_color = "#00ff00"

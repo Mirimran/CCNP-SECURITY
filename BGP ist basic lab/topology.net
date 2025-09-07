@@ -1,0 +1,122 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7200]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10001
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = R1.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R3 f1/1
+        f1/1 = R2 f1/1
+        x = -390.0
+        y = -229.0
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = R2.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R4 f1/0
+        f1/1 = R1 f1/1
+        x = 235.0
+        y = -228.0
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10101
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = R4.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R2 f1/0
+        f1/1 = R3 f1/0
+        x = 237.0
+        y = 141.0
+        z = 1.0
+        hx = -10.5
+        hy = -27.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = R3.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R4 f1/1
+        f1/1 = R1 f1/0
+        x = -394.0
+        y = 144.0
+        z = 1.0
+        hx = -2.5
+        hy = -28.0
+[GNS3-DATA]
+    configs = C:\Program Files\GNS3
+    width = 3900
+    height = 3800
+    [[NOTE 1]]
+        text = "192.1.13.0/24"
+        x = -509.0
+        y = -35.5
+        color = "#0000ff"
+    [[NOTE 2]]
+        text = "ASN-1"
+        x = -487.0
+        y = -289.5
+        color = "#ff0000"
+    [[NOTE 3]]
+        text = "ASN-3"
+        x = -498.0
+        y = 147.5
+        color = "#ff0000"
+    [[NOTE 4]]
+        text = "102.0.0.0/8\n112.1.0.0/16"
+        x = 311.0
+        y = -242.5
+    [[NOTE 5]]
+        text = "ASN-2"
+        x = 330.0
+        y = -277.5
+        color = "#ff0000"
+    [[NOTE 6]]
+        text = "ASN-4"
+        x = 331.0
+        y = 150.5
+        color = "#ff0000"
+    [[NOTE 7]]
+        text = "101.0.0.0/8\n111.1.0.0/16"
+        x = -521.0
+        y = -246.5
+    [[NOTE 8]]
+        text = "104.0.0.0/8\n114.1.0.0/16"
+        x = 313.0
+        y = 181.5
+    [[NOTE 9]]
+        text = "103.0.0.0/8\n113.1.0.0/16"
+        x = -518.0
+        y = 183.5
+    [[NOTE 10]]
+        text = "192.1.12.0/24"
+        x = -116.0
+        y = -244.5
+        color = "#0000ff"
+    [[NOTE 11]]
+        text = "192.1.24.0/24"
+        x = 296.0
+        y = -29.5
+        color = "#0000ff"
+    [[NOTE 12]]
+        text = "192.1.34.0/24"
+        x = -126.0
+        y = 173.5
+        color = "#0000ff"

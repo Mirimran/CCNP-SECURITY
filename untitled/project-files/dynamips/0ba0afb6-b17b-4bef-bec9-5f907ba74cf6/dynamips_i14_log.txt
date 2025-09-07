@@ -1,0 +1,43 @@
+Feb 26 15:45:51.184 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Feb 26 15:45:51.184 HYPERVISOR: Started on IP = localhost, TCP port = 53093.
+Feb 26 15:45:51.677 HYPERVISOR: exec_cmd: hypervisor version 
+Feb 26 15:45:51.681 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\projects\untitled\project-files\dynamips 
+Feb 26 15:45:51.681 GENERAL: working_dir=C:\Users\user\GNS3\projects\untitled\project-files\dynamips
+Feb 26 15:45:51.681 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\projects\untitled\project-files\dynamips\56d639b1-ad2f-4b8e-a46e-2a4b896502ed 
+Feb 26 15:45:51.681 GENERAL: working_dir=C:\Users\user\GNS3\projects\untitled\project-files\dynamips\56d639b1-ad2f-4b8e-a46e-2a4b896502ed
+Feb 26 15:45:51.681 HYPERVISOR: exec_cmd: vm create R12 12 c7200 
+Feb 26 15:45:51.681 VM: VM R12 created.
+Feb 26 15:45:51.692 HYPERVISOR: exec_cmd: vm set_con_tcp_port R12 5013 
+Feb 26 15:45:51.692 HYPERVISOR: exec_cmd: c7200 get_mac_addr R12 
+Feb 26 15:45:51.692 HYPERVISOR: exec_cmd: vm get_status R12 
+Feb 26 15:45:51.692 HYPERVISOR: exec_cmd: vm slot_add_binding R12 0 0 C7200-IO-FE 
+Feb 26 15:45:51.692 HYPERVISOR: exec_cmd: vm set_disk0 R12 0 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm set_exec_area R12 64 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm set_ios R12 C:/Users/user/GNS3/images/IOS/c7200-advipservicesk9-mz.152-4.S5.image 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: c7200 set_mac_addr R12 ca0c.0fc8.0000 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm set_nvram R12 512 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm set_ram R12 512 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm get_status R12 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm slot_add_binding R12 1 0 PA-POS-OC3 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm get_status R12 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm slot_add_binding R12 2 0 PA-FE-TX 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm get_status R12 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm slot_add_binding R12 3 0 PA-4T+ 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm get_status R12 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm slot_add_binding R12 4 0 PA-FE-TX 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm get_status R12 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm slot_add_binding R12 5 0 PA-FE-TX 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm get_status R12 
+Feb 26 15:45:51.697 HYPERVISOR: exec_cmd: vm slot_add_binding R12 6 0 PA-FE-TX 
+Feb 26 15:45:58.709 HYPERVISOR: exec_cmd: nio create_udp udp-f05b9a57-c4bd-40f1-9f3c-e0e5c1363706 10052 127.0.0.1 10053 
+Feb 26 15:45:58.956 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R12 0 0 udp-f05b9a57-c4bd-40f1-9f3c-e0e5c1363706 
+Feb 26 15:45:58.956 HYPERVISOR: exec_cmd: vm get_status R12 
+Feb 26 15:46:14.519 HYPERVISOR: exec_cmd: vm get_status R12 
+Feb 26 15:46:14.519 HYPERVISOR: exec_cmd: vm extract_config R12 
+Feb 26 15:46:14.606 HYPERVISOR: exec_cmd: vm get_status R12 
+Feb 26 15:46:14.607 HYPERVISOR: exec_cmd: vm extract_config R12 
+Feb 26 15:46:14.607 HYPERVISOR: exec_cmd: vm delete R12 
+Feb 26 15:46:14.607 VM: VM R12 destroyed.
+Feb 26 15:46:14.609 HYPERVISOR: exec_cmd: hypervisor stop 
+Feb 26 15:46:15.033 HYPERVISOR: Stopped.
+Feb 26 15:46:15.033 GENERAL: reset done.

@@ -1,0 +1,54 @@
+Jan 20 17:37:39.300 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Jan 20 17:37:39.300 HYPERVISOR: Started on IP = localhost, TCP port = 65479.
+Jan 20 17:37:39.807 HYPERVISOR: exec_cmd: hypervisor version 
+Jan 20 17:37:39.807 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips 
+Jan 20 17:37:39.807 GENERAL: working_dir=C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips
+Jan 20 17:37:39.807 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips\4aec104c-d313-4130-a323-fa8664785175 
+Jan 20 17:37:39.815 GENERAL: working_dir=C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips\4aec104c-d313-4130-a323-fa8664785175
+Jan 20 17:37:39.815 HYPERVISOR: exec_cmd: vm create R6 6 c7200 
+Jan 20 17:37:39.821 VM: VM R6 created.
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm set_con_tcp_port R6 5005 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: c7200 get_mac_addr R6 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm get_status R6 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm slot_add_binding R6 0 0 C7200-IO-FE 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm set_disk0 R6 0 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm set_exec_area R6 64 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm set_ios R6 C:/Users/user/GNS3/images/IOS/c7200-advipservicesk9-mz.152-4.S5.image 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: c7200 set_mac_addr R6 ca06.4130.0000 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm set_nvram R6 512 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm set_ram R6 512 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm get_status R6 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm slot_remove_binding R6 0 0 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm get_status R6 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm slot_add_binding R6 0 0 C7200-IO-GE-E 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm get_status R6 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm slot_add_binding R6 1 0 PA-GE 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm get_status R6 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm slot_add_binding R6 2 0 PA-GE 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm get_status R6 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm slot_add_binding R6 3 0 PA-4E 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm get_status R6 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm slot_add_binding R6 4 0 PA-8T 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm get_status R6 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm slot_add_binding R6 5 0 PA-4E 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm get_status R6 
+Jan 20 17:37:39.822 HYPERVISOR: exec_cmd: vm slot_add_binding R6 6 0 PA-8E 
+Jan 20 17:37:41.834 HYPERVISOR: exec_cmd: nio create_udp udp-168922ab-d85b-43e3-b1e3-0f7b7d99619a 10026 127.0.0.1 10027 
+Jan 20 17:37:42.086 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R6 0 0 udp-168922ab-d85b-43e3-b1e3-0f7b7d99619a 
+Jan 20 17:37:42.098 HYPERVISOR: exec_cmd: vm get_status R6 
+Jan 20 17:37:51.594 HYPERVISOR: exec_cmd: vm set_ghost_status R6 2 
+Jan 20 17:37:51.594 HYPERVISOR: exec_cmd: vm set_ghost_file R6 C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips\c7200-advipservicesk9-mz.152-4.S5.image-512.ghost 
+Jan 20 17:37:51.595 HYPERVISOR: exec_cmd: vm get_status R6 
+Jan 20 17:37:51.603 HYPERVISOR: exec_cmd: vm set_config R6 configs\i6_startup-config.cfg configs\i6_private-config.cfg 
+Jan 20 17:37:51.603 HYPERVISOR: exec_cmd: vm start R6 
+Jan 20 17:38:19.374 HYPERVISOR: exec_cmd: vm get_status R6 
+Jan 20 17:38:19.375 HYPERVISOR: exec_cmd: vm stop R6 
+Jan 20 17:38:19.493 VM: VM R6 shutdown.
+Jan 20 17:38:19.495 HYPERVISOR: exec_cmd: vm extract_config R6 
+Jan 20 17:38:19.859 HYPERVISOR: exec_cmd: vm get_status R6 
+Jan 20 17:38:19.859 HYPERVISOR: exec_cmd: vm extract_config R6 
+Jan 20 17:38:19.861 HYPERVISOR: exec_cmd: vm delete R6 
+Jan 20 17:38:19.861 VM: VM R6 destroyed.
+Jan 20 17:38:19.862 HYPERVISOR: exec_cmd: hypervisor stop 
+Jan 20 17:38:20.193 HYPERVISOR: Stopped.
+Jan 20 17:38:20.194 GENERAL: reset done.

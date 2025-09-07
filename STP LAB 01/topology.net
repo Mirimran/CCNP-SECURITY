@@ -1,0 +1,75 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7200]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10001
+    [[3725]]
+        image = D:\gns\c3725-adventerprisek9-mz.124-15.T14.image
+        ram = 128
+        idlepc = 0x60c086a8
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        model = 3725
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = NM-16ESW
+        f1/0 = R2 f1/0
+        f1/1 = R2 f1/1
+        f1/2 = R2 f1/2
+        symbol = EtherSwitch router
+        x = -371.5
+        y = -278.5
+        z = 1.0
+    [[ROUTER R2]]
+        model = 3725
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = NM-16ESW
+        f1/0 = R1 f1/0
+        f1/1 = R1 f1/1
+        f1/2 = R1 f1/2
+        symbol = EtherSwitch router
+        x = -356.5
+        y = 198.5
+        z = 1.0
+        hx = 24.0
+        hy = 59.0
+[GNS3-DATA]
+    configs = configs
+    [[NOTE 1]]
+        text = "f1/2"
+        x = 42.2452302244
+        y = -34.3230819382
+        interface = R2 f1/2
+    [[NOTE 2]]
+        text = "f1/1"
+        x = -35.7597105362
+        y = -33.6373919771
+        interface = R2 f1/1
+    [[NOTE 3]]
+        text = "f1/0"
+        x = -94.7572401559
+        y = -25.4802369577
+        interface = R2 f1/0
+    [[NOTE 4]]
+        text = "f1/2"
+        x = 36.7597105362
+        y = 46.6373919771
+        interface = R1 f1/2
+    [[NOTE 5]]
+        text = "f1/1"
+        x = -23.2452302244
+        y = 51.3230819382
+        interface = R1 f1/1
+    [[NOTE 6]]
+        text = "f1/0"
+        x = -71.2427598441
+        y = 50.4802369577
+        interface = R1 f1/0
+    [[PIXMAP 1]]
+        path = C:\Users\Imran\Desktop\WhatsApp Image 2025-07-20 at 11.00.21_93a4d29b.jpg
+        x = -97.0
+        y = -298.0

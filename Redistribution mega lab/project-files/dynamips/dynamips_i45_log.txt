@@ -1,0 +1,15 @@
+Apr 13 00:03:29.714 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Apr 13 00:03:29.715 HYPERVISOR: Started on IP = localhost, TCP port = 55320.
+Apr 13 00:03:30.217 HYPERVISOR: exec_cmd: hypervisor version 
+Apr 13 00:03:30.217 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\Projects\Redistribution mega lab\project-files\dynamips 
+Apr 13 00:03:30.217 GENERAL: working_dir=C:\Users\user\GNS3\Projects\Redistribution mega lab\project-files\dynamips
+Apr 13 00:03:30.217 HYPERVISOR: exec_cmd: ethsw create Switch12 
+Apr 13 00:03:43.115 HYPERVISOR: exec_cmd: nio create_udp udp-93ad6fab-4847-4b4c-94bc-d2bfa3d23f9b 10155 127.0.0.1 10154 
+Apr 13 00:03:43.115 HYPERVISOR: exec_cmd: ethsw add_nio Switch12 udp-93ad6fab-4847-4b4c-94bc-d2bfa3d23f9b 
+Apr 13 00:03:43.146 HYPERVISOR: exec_cmd: ethsw set_access_port Switch12 udp-93ad6fab-4847-4b4c-94bc-d2bfa3d23f9b 1 
+Apr 13 00:03:43.540 HYPERVISOR: exec_cmd: nio create_udp udp-23f3f787-599f-4f98-8a7e-f99abe4ab87c 10159 127.0.0.1 10158 
+Apr 13 00:03:43.540 HYPERVISOR: exec_cmd: ethsw add_nio Switch12 udp-23f3f787-599f-4f98-8a7e-f99abe4ab87c 
+Apr 13 00:03:43.576 HYPERVISOR: exec_cmd: ethsw set_access_port Switch12 udp-23f3f787-599f-4f98-8a7e-f99abe4ab87c 1 
+Apr 13 00:03:43.668 HYPERVISOR: exec_cmd: nio create_udp udp-7eb8c6c0-ed4a-4010-a0b3-0880c9c7edef 10162 127.0.0.1 10163 
+Apr 13 00:03:43.668 HYPERVISOR: exec_cmd: ethsw add_nio Switch12 udp-7eb8c6c0-ed4a-4010-a0b3-0880c9c7edef 
+Apr 13 00:03:43.693 HYPERVISOR: exec_cmd: ethsw set_access_port Switch12 udp-7eb8c6c0-ed4a-4010-a0b3-0880c9c7edef 1 

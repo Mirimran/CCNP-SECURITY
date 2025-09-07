@@ -1,0 +1,382 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10201
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R4 f2/1
+        f1/1 = R4 f3/0
+        slot2 = PA-2FE-TX
+        f2/0 = R4 f3/1
+        f2/1 = R7 f1/0
+        slot3 = PA-2FE-TX
+        f3/0 = R8 f1/0
+        f3/1 = R9 f1/0
+        slot4 = PA-2FE-TX
+        f4/0 = R6 f1/0
+        f4/1 = R6 f1/1
+        slot5 = PA-2FE-TX
+        f5/0 = R6 f2/0
+        x = -62.0
+        y = -278.0
+        z = 1.0
+    [[ROUTER R6]]
+        console = 2106
+        aux = 2506
+        cnfg = configs\R6.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f4/0
+        f1/1 = R5 f4/1
+        slot2 = PA-2FE-TX
+        f2/0 = R5 f5/0
+        f2/1 = R10 f1/0
+        slot3 = PA-2FE-TX
+        f3/0 = R11 f1/0
+        f3/1 = R12 f1/0
+        x = 92.0
+        y = 110.0
+        z = 1.0
+[127.0.0.1:7203]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10301
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R7]]
+        console = 2107
+        aux = 2507
+        cnfg = configs\R7.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f2/1
+        x = 479.0
+        y = -300.0
+        z = 1.0
+    [[ROUTER R8]]
+        console = 2108
+        aux = 2508
+        cnfg = configs\R8.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f3/0
+        x = 485.0
+        y = -198.0
+        z = 1.0
+[127.0.0.1:7200]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10001
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R4 f1/0
+        x = -777.0
+        y = -299.0
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R4 f1/1
+        x = -801.0
+        y = -134.0
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10101
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R1 f1/0
+        f1/1 = R2 f1/0
+        slot2 = PA-2FE-TX
+        f2/0 = R3 f1/0
+        f2/1 = R5 f1/0
+        slot3 = PA-2FE-TX
+        f3/0 = R5 f1/1
+        f3/1 = R5 f2/0
+        x = -370.0
+        y = 0.0
+        z = 1.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R4 f2/0
+        x = -803.0
+        y = 92.0
+        z = 1.0
+[127.0.0.1:7204]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10401
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R9]]
+        console = 2109
+        aux = 2509
+        cnfg = configs\R9.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f3/1
+        x = 574.0
+        y = -115.0
+        z = 1.0
+    [[ROUTER R10]]
+        console = 2110
+        aux = 2510
+        cnfg = configs\R10.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R6 f2/1
+        x = 528.0
+        y = 436.0
+        z = 1.0
+[127.0.0.1:7205]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10501
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R12]]
+        console = 2112
+        aux = 2512
+        cnfg = configs\R12.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R6 f3/1
+        x = 593.0
+        y = 252.0
+        z = 1.0
+    [[ROUTER R11]]
+        console = 2111
+        aux = 2511
+        cnfg = configs\R11.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R6 f3/0
+        x = 586.0
+        y = 354.0
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    m11 = 1.0
+    m22 = 1.0
+    [[NOTE 1]]
+        text = "13.0.0.0\n14.0.0.0\n15.0.0.0"
+        x = 412.0
+        y = 127.5
+    [[NOTE 2]]
+        text = "10.0.0.0\n11.0.0.0\n12.0.0.0"
+        x = 100.0
+        y = -148.5
+    [[NOTE 3]]
+        text = "7.0.0.0\n8.0.0.0\n9.0.0.0"
+        x = 167.0
+        y = -349.5
+    [[NOTE 4]]
+        text = "4.0.0.0\n5.0.0.0\n6.0.0.0"
+        x = -326.683332908
+        y = -168.649278299
+    [[NOTE 5]]
+        text = "3.0.0.0/8"
+        x = -606.697618258
+        y = 92.9802307403
+    [[NOTE 6]]
+        text = "2.0.0.0/8"
+        x = -571.342279198
+        y = -79.5538238691
+    [[NOTE 7]]
+        text = "1.0.0.0/8"
+        x = -609.526045382
+        y = -288.8574311
+    [[NOTE 8]]
+        text = "eigrp "
+        x = -623.668181006
+        y = 42.0685424949
+    [[NOTE 9]]
+        text = "ospf "
+        x = -632.15346238
+        y = -105.009667992
+    [[NOTE 10]]
+        text = "rip "
+        x = -574.170706323
+        y = -192.690908859
+    [[NOTE 11]]
+        text = "f1/0"
+        x = -54.8924521236
+        y = -38.5636071153
+        interface = R10 f1/0
+    [[NOTE 12]]
+        text = "f1/0"
+        x = -105.43838092
+        y = -21.0843045303
+        interface = R9 f1/0
+    [[NOTE 13]]
+        text = "f1/0"
+        x = -6.28308535641
+        y = 14.4608220023
+        interface = R8 f1/0
+    [[NOTE 14]]
+        text = "f1/0"
+        x = -46.3164201087
+        y = -29.7602221828
+        interface = R11 f1/0
+    [[NOTE 15]]
+        text = "f1/0"
+        x = 72.991003954
+        y = 21.1517059767
+        interface = R3 f1/0
+    [[NOTE 16]]
+        text = "f1/0"
+        x = 71.5959952448
+        y = 32.5047204183
+        interface = R2 f1/0
+    [[NOTE 17]]
+        text = "f1/0"
+        x = 67.9916542434
+        y = 41.3799931194
+        interface = R1 f1/0
+    [[NOTE 18]]
+        text = "f1/0"
+        x = -52.4840615499
+        y = -6.9076581639
+        interface = R12 f1/0
+    [[NOTE 19]]
+        text = "f1/0"
+        x = -44.9541587848
+        y = -21.0855298916
+        interface = R7 f1/0
+    [[NOTE 20]]
+        text = "f3/1"
+        x = 165.48406155
+        y = 30.9076581639
+        interface = R6 f3/1
+    [[NOTE 21]]
+        text = "f3/0"
+        x = 151.316420109
+        y = 73.7602221828
+        interface = R6 f3/0
+    [[NOTE 22]]
+        text = "f2/1"
+        x = 93.8924521236
+        y = 110.563607115
+        interface = R6 f2/1
+    [[NOTE 23]]
+        text = "f2/0"
+        x = 44.5962279494
+        y = -24.3340293514
+        interface = R6 f2/0
+    [[NOTE 24]]
+        text = "f1/1"
+        x = 44.8908743144
+        y = -50.0231415685
+        interface = R6 f1/1
+    [[NOTE 25]]
+        text = "f1/0"
+        x = 36.2435511319
+        y = -77.1785854599
+        interface = R6 f1/0
+    [[NOTE 26]]
+        text = "f5/0"
+        x = 81.1091256856
+        y = 109.023141568
+        interface = R5 f5/0
+    [[NOTE 27]]
+        text = "f4/1"
+        x = 70.4037720506
+        y = 83.3340293514
+        interface = R5 f4/1
+    [[NOTE 28]]
+        text = "f4/0"
+        x = 72.7564488681
+        y = 55.1785854599
+        interface = R5 f4/0
+    [[NOTE 29]]
+        text = "f3/1"
+        x = 95.4383809198
+        y = -15.9156954697
+        interface = R5 f3/1
+    [[NOTE 30]]
+        text = "f3/0"
+        x = 96.2830853564
+        y = -44.4608220023
+        interface = R5 f3/0
+    [[NOTE 31]]
+        text = "f2/1"
+        x = 94.9541587848
+        y = -65.9144701084
+        interface = R5 f2/1
+    [[NOTE 32]]
+        text = "f2/0"
+        x = -57.2059419937
+        y = 26.2346455262
+        interface = R5 f2/0
+    [[NOTE 33]]
+        text = "f1/1"
+        x = -61.3958257541
+        y = -4.71557544227
+        interface = R5 f1/1
+    [[NOTE 34]]
+        text = "f1/0"
+        x = -66.8008838739
+        y = -41.240464958
+        interface = R5 f1/0
+    [[NOTE 35]]
+        text = "f3/1"
+        x = 110.395825754
+        y = 2.71557544227
+        interface = R4 f3/1
+    [[NOTE 36]]
+        text = "f3/0"
+        x = 111.205941994
+        y = -21.2346455262
+        interface = R4 f3/0
+    [[NOTE 37]]
+        text = "f2/1"
+        x = 109.800883874
+        y = -49.759535042
+        interface = R4 f2/1
+    [[NOTE 38]]
+        text = "f2/0"
+        x = -55.991003954
+        y = 24.8482940233
+        interface = R4 f2/0
+    [[NOTE 39]]
+        text = "f1/1"
+        x = -112.821391989
+        y = -26.6346627332
+        interface = R4 f1/1
+    [[NOTE 40]]
+        text = "f1/0"
+        x = -57.707382996
+        y = -63.6348271154
+        interface = R4 f1/0
+    [[PIXMAP 1]]
+        path = C:\Users\user\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\D630553E32AE21FB1A6DF39C702D2C5C\WhatsApp Image 2025-06-05 at 10.37.23_1fb5d3af.jpg
+        x = -841.058441227
+        y = 628.051298552

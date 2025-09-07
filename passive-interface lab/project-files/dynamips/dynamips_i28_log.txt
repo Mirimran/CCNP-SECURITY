@@ -1,0 +1,41 @@
+Jan 30 18:59:16.962 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Jan 30 18:59:16.962 HYPERVISOR: Started on IP = localhost, TCP port = 59514.
+Jan 30 18:59:17.450 HYPERVISOR: exec_cmd: hypervisor version 
+Jan 30 18:59:17.450 HYPERVISOR: exec_cmd: hypervisor working_dir D:\LABS\passive-interface lab\project-files\dynamips 
+Jan 30 18:59:17.450 GENERAL: working_dir=D:\LABS\passive-interface lab\project-files\dynamips
+Jan 30 18:59:17.450 HYPERVISOR: exec_cmd: hypervisor working_dir D:\LABS\passive-interface lab\project-files\dynamips\1e8f6105-13c4-4bb5-b47f-3b8170167d48 
+Jan 30 18:59:17.450 GENERAL: working_dir=D:\LABS\passive-interface lab\project-files\dynamips\1e8f6105-13c4-4bb5-b47f-3b8170167d48
+Jan 30 18:59:17.450 HYPERVISOR: exec_cmd: vm create R15 15 c7200 
+Jan 30 18:59:17.450 VM: VM R15 created.
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm set_con_tcp_port R15 5020 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: c7200 get_mac_addr R15 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm get_status R15 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm slot_add_binding R15 0 0 C7200-IO-FE 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm set_disk0 R15 0 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm set_exec_area R15 64 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm set_ios R15 C:/Users/user/GNS3/images/IOS/c7200-advipservicesk9-mz.152-4.S5.image 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: c7200 set_mac_addr R15 ca0f.3b00.0000 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm set_nvram R15 512 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm set_ram R15 512 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm get_status R15 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm slot_remove_binding R15 0 0 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm get_status R15 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm slot_add_binding R15 0 0 C7200-IO-GE-E 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm get_status R15 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm slot_add_binding R15 1 0 PA-GE 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm get_status R15 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm slot_add_binding R15 2 0 PA-GE 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm get_status R15 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm slot_add_binding R15 3 0 PA-4E 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm get_status R15 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm slot_add_binding R15 4 0 PA-8T 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm get_status R15 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm slot_add_binding R15 5 0 PA-4E 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm get_status R15 
+Jan 30 18:59:17.465 HYPERVISOR: exec_cmd: vm slot_add_binding R15 6 0 PA-8E 
+Jan 30 18:59:24.157 HYPERVISOR: exec_cmd: nio create_udp udp-598dc67f-eaea-42cb-b724-4f7b9778f753 10070 127.0.0.1 10071 
+Jan 30 18:59:24.997 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R15 0 0 udp-598dc67f-eaea-42cb-b724-4f7b9778f753 
+Jan 30 18:59:24.997 HYPERVISOR: exec_cmd: vm get_status R15 
+Jan 30 19:00:17.704 HYPERVISOR: Stopped.
+Jan 30 19:00:17.705 VM: VM R15 destroyed.
+Jan 30 19:00:17.709 GENERAL: reset done.

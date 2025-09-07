@@ -1,0 +1,22 @@
+Apr 12 15:19:10.332 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Apr 12 15:19:10.332 HYPERVISOR: Started on IP = localhost, TCP port = 56037.
+Apr 12 15:19:10.795 HYPERVISOR: exec_cmd: hypervisor version 
+Apr 12 15:19:10.795 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\projects\EIGRP lab 1\project-files\dynamips 
+Apr 12 15:19:10.795 GENERAL: working_dir=C:\Users\user\GNS3\projects\EIGRP lab 1\project-files\dynamips
+Apr 12 15:19:10.795 HYPERVISOR: exec_cmd: ethsw create Switch2 
+Apr 12 15:19:17.538 HYPERVISOR: exec_cmd: nio create_udp udp-11bff778-a5f7-43f2-825c-e4bc56511ebd 10013 127.0.0.1 10012 
+Apr 12 15:19:17.538 HYPERVISOR: exec_cmd: ethsw add_nio Switch2 udp-11bff778-a5f7-43f2-825c-e4bc56511ebd 
+Apr 12 15:19:17.554 HYPERVISOR: exec_cmd: ethsw set_access_port Switch2 udp-11bff778-a5f7-43f2-825c-e4bc56511ebd 1 
+Apr 12 15:19:18.591 HYPERVISOR: exec_cmd: nio create_udp udp-9eab136a-6dc1-401c-8636-72eb170f8362 10017 127.0.0.1 10016 
+Apr 12 15:19:18.591 HYPERVISOR: exec_cmd: ethsw add_nio Switch2 udp-9eab136a-6dc1-401c-8636-72eb170f8362 
+Apr 12 15:19:18.622 HYPERVISOR: exec_cmd: ethsw set_access_port Switch2 udp-9eab136a-6dc1-401c-8636-72eb170f8362 1 
+Apr 12 15:19:19.655 HYPERVISOR: exec_cmd: nio create_udp udp-40f8a374-2129-4338-83c4-95ee9981e16d 10021 127.0.0.1 10020 
+Apr 12 15:19:19.655 HYPERVISOR: exec_cmd: ethsw add_nio Switch2 udp-40f8a374-2129-4338-83c4-95ee9981e16d 
+Apr 12 15:19:19.677 HYPERVISOR: exec_cmd: ethsw set_access_port Switch2 udp-40f8a374-2129-4338-83c4-95ee9981e16d 1 
+Apr 12 15:19:23.960 HYPERVISOR: exec_cmd: nio create_udp udp-7e8df28a-2ae5-492f-bc65-da85942ab669 10045 127.0.0.1 10044 
+Apr 12 15:19:23.960 HYPERVISOR: exec_cmd: ethsw add_nio Switch2 udp-7e8df28a-2ae5-492f-bc65-da85942ab669 
+Apr 12 15:19:23.966 HYPERVISOR: exec_cmd: ethsw set_access_port Switch2 udp-7e8df28a-2ae5-492f-bc65-da85942ab669 1 
+Apr 12 15:31:51.555 HYPERVISOR: exec_cmd: ethsw delete Switch2 
+Apr 12 15:31:51.654 HYPERVISOR: exec_cmd: hypervisor stop 
+Apr 12 15:31:51.665 HYPERVISOR: Stopped.
+Apr 12 15:31:51.665 GENERAL: reset done.

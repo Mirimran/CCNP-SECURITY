@@ -1,0 +1,224 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = c:\users\user\appdata\local\temp\GNS3_ojvm9q\working
+    udp = 10201
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R4 f1/0
+        x = 693.0
+        y = -94.0
+        z = 1.0
+[127.0.0.1:7200]
+    workingdir = c:\users\user\appdata\local\temp\GNS3_ojvm9q\working
+    udp = 10001
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R2 f1/0
+        x = -772.0
+        y = -74.0
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R1 f1/0
+        f1/1 = R3 f1/0
+        x = -219.0
+        y = -80.0
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = c:\users\user\appdata\local\temp\GNS3_ojvm9q\working
+    udp = 10101
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f1/0
+        f1/1 = R3 f1/1
+        x = 101.0
+        y = -89.0
+        z = 1.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R2 f1/1
+        f1/1 = R4 f1/1
+        x = -69.0
+        y = -336.0
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    [[NOTE 1]]
+        text = "B 5.0.0.0/8 via 34.0.0.4 (300)"
+        x = -680.0
+        y = 186.5
+    [[NOTE 2]]
+        text = "B 5.0.0.0/8 via 34.0.0.4 (300)"
+        x = 205.0
+        y = -332.5
+    [[NOTE 3]]
+        text = "5.0.0.0/8"
+        x = 769.0
+        y = -93.5
+    [[NOTE 4]]
+        text = "B 1.0.0.0/8 via 23.0.0.2 (NH) 100"
+        x = 278.0
+        y = 128.5
+    [[NOTE 5]]
+        text = "B 1.0.0.0/8 via 23.0.0.2 (NH) 100"
+        x = 212.0
+        y = -361.5
+    [[NOTE 6]]
+        text = "BGP TABLE (Sh ip BGP)"
+        x = 193.0
+        y = -401.5
+    [[NOTE 7]]
+        text = "B 1.0.0.0/8 via  200.0.0.1 (NH) 100"
+        x = -776.0
+        y = 94.5
+    [[NOTE 8]]
+        text = "EBGP"
+        x = 391.0
+        y = -128.5
+        color = "#0000ff"
+    [[NOTE 9]]
+        text = "IBGP"
+        x = 54.0
+        y = -253.5
+        color = "#0000ff"
+    [[NOTE 10]]
+        text = "IBGP"
+        x = -188.0
+        y = -253.5
+        color = "#0000ff"
+    [[NOTE 11]]
+        text = "EBGP"
+        x = -521.0
+        y = -114.5
+        color = "#0000ff"
+    [[NOTE 12]]
+        text = "RIP"
+        x = -65.0
+        y = -201.5
+    [[NOTE 13]]
+        text = "1.0.0.0/8"
+        x = -892.0
+        y = -67.5
+    [[NOTE 14]]
+        text = "150.50.0.0/16"
+        x = 353.0
+        y = -100.5
+    [[NOTE 15]]
+        text = "34.0.0.0/8"
+        x = 30.0
+        y = -233.5
+    [[NOTE 16]]
+        text = "23.0.0.0/8"
+        x = -204.0
+        y = -234.5
+    [[NOTE 17]]
+        text = "200.0.0.0/24"
+        x = -576.0
+        y = -87.5
+    [[NOTE 18]]
+        text = "ASN-300"
+        x = 758.0
+        y = -166.5
+    [[NOTE 19]]
+        text = "ASN-200"
+        x = -95.0
+        y = -411.5
+    [[NOTE 20]]
+        text = "ASN-100"
+        x = -870.0
+        y = -151.5
+    [[NOTE 21]]
+        text = "f1/0"
+        x = -43.9985733963
+        y = 21.3378257888
+        interface = R5 f1/0
+    [[NOTE 22]]
+        text = "f1/1"
+        x = -45.6781346232
+        y = -12.9499955996
+        interface = R4 f1/1
+    [[NOTE 23]]
+        text = "f1/0"
+        x = 72.9985733963
+        y = 21.6621742112
+        interface = R4 f1/0
+    [[NOTE 24]]
+        text = "f1/1"
+        x = 69.6781346232
+        y = 46.9499955996
+        interface = R3 f1/1
+    [[NOTE 25]]
+        text = "f1/0"
+        x = -42.2218600073
+        y = 46.5119744124
+        interface = R3 f1/0
+    [[NOTE 26]]
+        text = "f1/1"
+        x = 53.2218600073
+        y = -12.5119744124
+        interface = R2 f1/1
+    [[NOTE 27]]
+        text = "f1/0"
+        x = -64.9976457971
+        y = 23.4339708405
+        interface = R2 f1/0
+    [[NOTE 28]]
+        text = "f1/0"
+        x = 72.9976457971
+        y = 21.5660291595
+        interface = R1 f1/0
+    [[SHAPE 1]]
+        type = rectangle
+        x = 198.0
+        y = -369.0
+        width = 318.0
+        height = 100.0
+    [[SHAPE 2]]
+        type = rectangle
+        x = 695.0
+        y = -140.0
+        width = 200.0
+        height = 100.0
+    [[SHAPE 3]]
+        type = rectangle
+        x = -212.0
+        y = -370.0
+        width = 378.0
+        height = 351.0
+    [[SHAPE 4]]
+        type = rectangle
+        x = -906.0
+        y = -122.0
+        width = 200.0
+        height = 100.0

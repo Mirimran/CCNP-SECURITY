@@ -1,0 +1,421 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = c:\users\user\appdata\local\temp\GNS3__zrecc\working
+    udp = 10201
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R7 f3/0
+        x = -757.0
+        y = 322.0
+        z = 1.0
+    [[ROUTER R6]]
+        console = 2106
+        aux = 2506
+        cnfg = configs\R6.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R8 f3/0
+        x = 666.0
+        y = 334.0
+        z = 1.0
+[127.0.0.1:7203]
+    workingdir = c:\users\user\appdata\local\temp\GNS3__zrecc\working
+    udp = 10301
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R7]]
+        console = 2107
+        aux = 2507
+        cnfg = configs\R7.cfg
+        slot1 = PA-8T
+        s1/0 = R8 s1/0
+        s1/1 = R8 s1/1
+        s1/2 = R8 s1/2
+        slot2 = PA-2FE-TX
+        f2/0 = R1 f1/0
+        f2/1 = R3 f1/0
+        slot3 = PA-2FE-TX
+        f3/0 = R5 f1/0
+        x = -290.0
+        y = -17.0
+        z = 1.0
+    [[ROUTER R8]]
+        console = 2108
+        aux = 2508
+        cnfg = configs\R8.cfg
+        slot1 = PA-8T
+        s1/0 = R7 s1/0
+        s1/1 = R7 s1/1
+        s1/2 = R7 s1/2
+        slot2 = PA-2FE-TX
+        f2/0 = R2 f1/0
+        f2/1 = R4 f1/0
+        slot3 = PA-2FE-TX
+        f3/0 = R6 f1/0
+        x = 131.0
+        y = -15.0
+        z = 1.0
+[127.0.0.1:7200]
+    workingdir = c:\users\user\appdata\local\temp\GNS3__zrecc\working
+    udp = 10001
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R7 f2/0
+        x = -725.0
+        y = -332.0
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R8 f2/0
+        x = 658.0
+        y = -331.0
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = c:\users\user\appdata\local\temp\GNS3__zrecc\working
+    udp = 10101
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R8 f2/1
+        x = 665.0
+        y = -1.0
+        z = 1.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R7 f2/1
+        x = -739.0
+        y = 1.0
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    [[NOTE 1]]
+        text = "s1/2                 f3/0"
+        x = 86.0
+        y = 272.5
+    [[NOTE 2]]
+        text = "f3/0            s1/2"
+        x = -336.0
+        y = 289.5
+    [[NOTE 3]]
+        text = "HCL"
+        x = 137.0
+        y = 244.5
+    [[NOTE 4]]
+        text = "HCL"
+        x = -280.0
+        y = 259.5
+    [[NOTE 5]]
+        text = "s1/1           f2/1 "
+        x = 68.0
+        y = 185.5
+    [[NOTE 6]]
+        text = "f2/1           s1/1"
+        x = -342.0
+        y = 204.5
+    [[NOTE 7]]
+        text = "WIPRO"
+        x = 115.0
+        y = 164.5
+    [[NOTE 8]]
+        text = "WIPRO"
+        x = -296.0
+        y = 175.5
+    [[NOTE 9]]
+        text = "R 1.0.0.0/8"
+        x = 636.0
+        y = -262.5
+        color = "#0000ff"
+    [[NOTE 10]]
+        text = "R 1.0.0.0/8"
+        x = 96.0
+        y = 114.5
+        color = "#0000ff"
+    [[NOTE 11]]
+        text = "f2/0"
+        x = 198.0
+        y = 94.5
+    [[NOTE 12]]
+        text = "S1/0"
+        x = 64.0
+        y = 92.5
+    [[NOTE 13]]
+        text = "S1/0"
+        x = -216.0
+        y = 110.5
+    [[NOTE 14]]
+        text = "R 1.0.0.0/8"
+        x = -303.0
+        y = 129.5
+        color = "#0000ff"
+    [[NOTE 15]]
+        text = "f2/0"
+        x = -344.0
+        y = 110.5
+    [[NOTE 16]]
+        text = "IBM"
+        x = 122.0
+        y = 73.5
+    [[NOTE 17]]
+        text = "IBM"
+        x = -283.0
+        y = 91.5
+    [[NOTE 18]]
+        text = "28.0.0.0/8\n   RIP"
+        x = 339.0
+        y = -201.5
+    [[NOTE 19]]
+        text = "17.0.0.0/8\n   RIP"
+        x = -502.0
+        y = -209.5
+    [[NOTE 20]]
+        text = "200.1.1.0/24\n\n200.2.2.0/24\n\n200.3.3.0/24"
+        x = -117.0
+        y = -133.5
+    [[NOTE 21]]
+        text = "5.0.0.0/8"
+        x = -858.0
+        y = 331.5
+    [[NOTE 22]]
+        text = "3.0.0.0/8"
+        x = -851.0
+        y = 5.5
+    [[NOTE 23]]
+        text = "1.0.0.0/8"
+        x = -826.0
+        y = -328.5
+    [[NOTE 24]]
+        text = "HCL-SXR"
+        x = 772.0
+        y = 304.5
+    [[NOTE 25]]
+        text = "HCL-DEL"
+        x = -881.0
+        y = 291.5
+    [[NOTE 26]]
+        text = "WIPRO-SXR"
+        x = 756.0
+        y = -36.5
+    [[NOTE 27]]
+        text = "WIPRO-DEL"
+        x = -859.0
+        y = -44.5
+    [[NOTE 28]]
+        text = "IBM-SXR"
+        x = 759.0
+        y = -380.5
+    [[NOTE 29]]
+        text = "IBM-DEL"
+        x = -844.0
+        y = -382.5
+    [[NOTE 30]]
+        text = "f3/0"
+        x = 66.5019321265
+        y = 43.8545314246
+        interface = R8 f3/0
+    [[NOTE 31]]
+        text = "f2/1"
+        x = 72.9862602212
+        y = 23.0483289197
+        interface = R8 f2/1
+    [[NOTE 32]]
+        text = "f2/0"
+        x = 48.3054594351
+        y = -44.5702565114
+        interface = R8 f2/0
+    [[NOTE 33]]
+        text = "s1/2"
+        x = -97.9864635567
+        y = -39.2732845549
+        interface = R8 s1/2
+    [[NOTE 34]]
+        text = "s1/1"
+        x = -87.9389581545
+        y = -76.2731717161
+        interface = R8 s1/1
+    [[NOTE 35]]
+        text = "s1/0"
+        x = -89.9627108556
+        y = -118.273228136
+        interface = R8 s1/0
+    [[NOTE 36]]
+        text = "f3/0"
+        x = -14.3704125445
+        y = 63.4980082496
+        interface = R7 f3/0
+    [[NOTE 37]]
+        text = "f2/1"
+        x = -71.9678959937
+        y = 26.6022764541
+        interface = R7 f2/1
+    [[NOTE 38]]
+        text = "f2/0"
+        x = -39.3976848617
+        y = -56.4603924861
+        interface = R7 f2/0
+    [[NOTE 39]]
+        text = "s1/2"
+        x = 107.938958155
+        y = -33.7268282839
+        interface = R7 s1/2
+    [[NOTE 40]]
+        text = "s1/1"
+        x = 107.986463557
+        y = -73.7267154451
+        interface = R7 s1/1
+    [[NOTE 41]]
+        text = "s1/0"
+        x = 107.962710856
+        y = -116.726771864
+        interface = R7 s1/0
+    [[NOTE 42]]
+        text = "f1/0"
+        x = -61.5019321265
+        y = -1.8545314246
+        interface = R6 f1/0
+    [[NOTE 43]]
+        text = "f1/0"
+        x = 65.3704125445
+        y = -1.49800824964
+        interface = R5 f1/0
+    [[NOTE 44]]
+        text = "f1/0"
+        x = -6.98626022118
+        y = 20.9516710803
+        interface = R4 f1/0
+    [[NOTE 45]]
+        text = "f1/0"
+        x = 72.9678959937
+        y = 20.3977235459
+        interface = R3 f1/0
+    [[NOTE 46]]
+        text = "f1/0"
+        x = -1.30545943513
+        y = 42.5702565114
+        interface = R2 f1/0
+    [[NOTE 47]]
+        text = "f1/0"
+        x = 65.3976848617
+        y = 45.4603924861
+        interface = R1 f1/0
+    [[SHAPE 1]]
+        type = ellipse
+        x = 69.0
+        y = 245.0
+        width = 200.0
+        height = 73.0
+        border_style = 2
+    [[SHAPE 2]]
+        type = ellipse
+        x = -357.0
+        y = 256.0
+        width = 200.0
+        height = 73.0
+        border_style = 2
+    [[SHAPE 3]]
+        type = ellipse
+        x = 50.0
+        y = 161.0
+        width = 200.0
+        height = 73.0
+        border_style = 2
+    [[SHAPE 4]]
+        type = ellipse
+        x = -362.0
+        y = 175.0
+        width = 200.0
+        height = 73.0
+        border_style = 2
+    [[SHAPE 5]]
+        type = ellipse
+        x = 46.0
+        y = 73.0
+        width = 200.0
+        height = 73.0
+        border_style = 2
+    [[SHAPE 6]]
+        type = ellipse
+        x = -358.0
+        y = 90.0
+        width = 200.0
+        height = 73.0
+        border_style = 2
+    [[SHAPE 7]]
+        type = rectangle
+        x = 659.0
+        y = 301.0
+        width = 200.0
+        height = 100.0
+        fill_color = "#aaaaff"
+        border_color = "#ffffff"
+    [[SHAPE 8]]
+        type = rectangle
+        x = -888.0
+        y = 291.0
+        width = 200.0
+        height = 100.0
+        fill_color = "#aaaaff"
+        border_color = "#ffffff"
+    [[SHAPE 9]]
+        type = rectangle
+        x = 664.0
+        y = -39.0
+        width = 200.0
+        height = 100.0
+        fill_color = "#ffaa00"
+        border_color = "#ffffff"
+    [[SHAPE 10]]
+        type = rectangle
+        x = -871.0
+        y = -41.0
+        width = 200.0
+        height = 100.0
+        fill_color = "#ffaa00"
+        border_color = "#ffffff"
+    [[SHAPE 11]]
+        type = rectangle
+        x = 663.0
+        y = -388.0
+        width = 200.0
+        height = 100.0
+        fill_color = "#aaff7f"
+        border_color = "#ffffff"
+    [[SHAPE 12]]
+        type = rectangle
+        x = -862.0
+        y = -388.0
+        width = 200.0
+        height = 100.0
+        fill_color = "#aaff7f"
+        border_color = "#ffffff"

@@ -1,0 +1,242 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10201
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        slot1 = PA-GE
+        g1/0 = R4 g2/0
+        slot2 = PA-GE
+        g2/0 = R6 g1/0
+        x = -168.0
+        y = -71.0
+        z = 1.0
+    [[ROUTER R6]]
+        console = 2106
+        aux = 2506
+        cnfg = configs\R6.cfg
+        slot1 = PA-GE
+        g1/0 = R5 g2/0
+        slot2 = PA-GE
+        g2/0 = R7 g1/0
+        x = -171.0
+        y = -348.0
+        z = 1.0
+[127.0.0.1:7203]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10301
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R7]]
+        console = 2107
+        aux = 2507
+        cnfg = configs\R7.cfg
+        slot1 = PA-GE
+        g1/0 = R6 g2/0
+        slot2 = PA-GE
+        g2/0 = R8 g1/0
+        x = 219.0
+        y = -346.0
+        z = 1.0
+    [[ROUTER R8]]
+        console = 2108
+        aux = 2508
+        cnfg = configs\R8.cfg
+        slot1 = PA-GE
+        g1/0 = R7 g2/0
+        slot2 = PA-GE
+        g2/0 = R9 g1/0
+        slot3 = PA-GE
+        g3/0 = R11 g1/0
+        x = 219.0
+        y = -83.0
+        z = 1.0
+[127.0.0.1:7200]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10001
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-GE
+        g1/0 = R2 g1/0
+        x = -850.0
+        y = -65.0
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-GE
+        g1/0 = R1 g1/0
+        slot2 = PA-GE
+        g2/0 = R3 g1/0
+        x = -855.0
+        y = -333.0
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10101
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = PA-GE
+        g1/0 = R3 g2/0
+        slot2 = PA-GE
+        g2/0 = R5 g1/0
+        x = -575.0
+        y = -71.0
+        z = 1.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = PA-GE
+        g1/0 = R2 g2/0
+        slot2 = PA-GE
+        g2/0 = R4 g1/0
+        x = -570.0
+        y = -334.0
+        z = 1.0
+[127.0.0.1:7204]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10401
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R9]]
+        console = 2109
+        aux = 2509
+        cnfg = configs\R9.cfg
+        slot1 = PA-GE
+        g1/0 = R8 g2/0
+        slot2 = PA-GE
+        g2/0 = R10 g1/0
+        x = 584.0
+        y = -84.0
+        z = 1.0
+    [[ROUTER R10]]
+        console = 2110
+        aux = 2510
+        cnfg = configs\R10.cfg
+        slot1 = PA-GE
+        g1/0 = R9 g2/0
+        x = 786.0
+        y = -83.0
+        z = 1.0
+[127.0.0.1:7205]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10501
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R12]]
+        console = 2112
+        aux = 2512
+        cnfg = configs\R12.cfg
+        slot1 = PA-GE
+        g1/0 = R11 g2/0
+        x = 219.0
+        y = 338.0
+        z = 1.0
+    [[ROUTER R11]]
+        console = 2111
+        aux = 2511
+        cnfg = configs\R11.cfg
+        slot1 = PA-GE
+        g1/0 = R8 g3/0
+        slot2 = PA-GE
+        g2/0 = R12 g1/0
+        x = 221.0
+        y = 149.0
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    m11 = 1.0
+    m22 = 1.0
+    [[NOTE 1]]
+        text = "ASN 114\n"
+        x = 271.0
+        y = 95.5
+    [[NOTE 2]]
+        text = "192.168.11.1/24\n192.168.24.1/24\n"
+        x = -858.0
+        y = 41.5
+    [[NOTE 3]]
+        text = "4.0.0.0/8"
+        x = -408.0
+        y = -89.5
+    [[NOTE 4]]
+        text = "8.0.0.0/8"
+        x = 347.0
+        y = -95.5
+    [[NOTE 5]]
+        text = "OSPf 100\n"
+        x = 258.0
+        y = 243.5
+    [[NOTE 6]]
+        text = "11.0.0.0/8"
+        x = 99.0
+        y = 50.5
+    [[NOTE 7]]
+        text = "ASN 111"
+        x = -716.0
+        y = -403.5
+    [[NOTE 8]]
+        text = "ASN 113"
+        x = 673.0
+        y = -163.5
+    [[NOTE 9]]
+        text = "ASN 112 "
+        x = -26.0
+        y = -258.5
+    [[SHAPE 1]]
+        type = rectangle
+        x = -195.0
+        y = -366.0
+        width = 502.0
+        height = 371.0
+    [[SHAPE 2]]
+        type = rectangle
+        x = 104.0
+        y = 125.0
+        width = 258.0
+        height = 288.0
+    [[SHAPE 3]]
+        type = rectangle
+        x = -872.0
+        y = -356.0
+        width = 403.0
+        height = 376.0
+    [[SHAPE 4]]
+        type = rectangle
+        x = 554.0
+        y = -177.0
+        width = 330.0
+        height = 252.0

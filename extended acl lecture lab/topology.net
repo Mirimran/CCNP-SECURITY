@@ -1,0 +1,76 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7200]
+    workingdir = c:\users\user\appdata\local\temp\GNS3_sclq1e\working
+    udp = 10001
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x6066a998
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R2 f1/0
+        x = -574.0
+        y = -348.0
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R1 f1/0
+        x = 62.0
+        y = -345.0
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    [[NOTE 1]]
+        text = "Ping 1.0.0.1\nPing 1.0.0.1 source 2.0.0.2\n--------------------------------\nTelnet 1.0.0.1\nTelnet 1.0.0.1 /source-int loo1"
+        x = 102.0
+        y = -253.5
+    [[NOTE 2]]
+        text = "# Access-list 100 Deny Tcp    2.0.0.0   0.255.255.255   1.0.0.0    0.255.255.255 eq 23\n# Access-list 100 Deny icmp  22.0.0.0  0.255.255.255  11.0.0.0  0.255.255.255\n# Access-list 100 perm ip       any   any\n\n# Int f1/0\n     IP access-group 100 in"
+        x = -728.0
+        y = -157.5
+    [[NOTE 3]]
+        text = "1.0.0.0/8<----Telnet---- 2.0.0.0/8\n11.0.0./8<----Icmp---- 22.0.0.0/8"
+        x = -415.0
+        y = -274.5
+    [[NOTE 4]]
+        text = "TELNET"
+        x = -567.0
+        y = -400.5
+    [[NOTE 5]]
+        text = "11.0.0.0/8"
+        x = -693.0
+        y = -313.5
+    [[NOTE 6]]
+        text = "1.0.0.0/8"
+        x = -693.0
+        y = -372.5
+    [[NOTE 7]]
+        text = "22.0.0.0/8"
+        x = 157.0
+        y = -322.5
+    [[NOTE 8]]
+        text = "2.0.0.0/8"
+        x = 154.0
+        y = -374.5
+    [[NOTE 9]]
+        text = "10.0.0.0/8"
+        x = -319.0
+        y = -357.5
+    [[NOTE 10]]
+        text = "f1/0"
+        x = -42.9995550092
+        y = 18.8113228537
+        interface = R2 f1/0
+    [[NOTE 11]]
+        text = "f1/0"
+        x = 72.9995550092
+        y = 22.1886771463
+        interface = R1 f1/0

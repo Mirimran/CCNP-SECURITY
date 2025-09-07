@@ -1,0 +1,368 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10201
+    [[3725]]
+        image = D:\gns\c3725-adventerprisek9-mz.124-15.T14.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R12]]
+        model = 3725
+        console = 2112
+        aux = 2512
+        cnfg = configs\R12.cfg
+        f0/0 = R4 f1/2
+        symbol = computer
+        x = 636.0
+        y = 75.0
+        z = 1.0
+    [[ROUTER R11]]
+        model = 3725
+        console = 2111
+        aux = 2511
+        cnfg = configs\R11.cfg
+        f0/0 = R4 f1/1
+        symbol = computer
+        x = 470.0
+        y = 78.0
+        z = 1.0
+    [[ROUTER R9]]
+        model = 3725
+        console = 2109
+        aux = 2509
+        cnfg = configs\R9.cfg
+        f0/0 = R3 f1/2
+        symbol = computer
+        x = -647.0
+        y = 91.0
+        z = 1.0
+    [[ROUTER R10]]
+        model = 3725
+        console = 2110
+        aux = 2510
+        cnfg = configs\R10.cfg
+        f0/0 = R3 f1/3
+        symbol = computer
+        x = -428.0
+        y = 100.0
+        z = 1.0
+[127.0.0.1:7203]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10301
+    [[3725]]
+        image = D:\gns\c3725-adventerprisek9-mz.124-15.T14.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R13]]
+        model = 3725
+        console = 2113
+        aux = 2513
+        cnfg = configs\R13.cfg
+        f0/0 = R4 f1/3
+        symbol = computer
+        x = 789.0
+        y = 65.0
+        z = 1.0
+[127.0.0.1:7200]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10001
+    [[3725]]
+        image = D:\gns\c3725-adventerprisek9-mz.124-15.T14.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        model = 3725
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = NM-16ESW
+        f1/0 = R2 f1/4
+        f1/1 = R11 f0/0
+        f1/2 = R12 f0/0
+        f1/3 = R13 f0/0
+        symbol = EtherSwitch router
+        x = 597.5
+        y = -234.5
+        z = 1.0
+    [[ROUTER R1]]
+        model = 3725
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        f0/0 = R2 f1/0
+        f0/1 = R2 f1/1
+        slot1 = NM-1FE-TX
+        f1/0 = R2 f1/2
+        x = -84.0
+        y = -476.0
+        z = 1.0
+    [[ROUTER R2]]
+        model = 3725
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = NM-16ESW
+        f1/0 = R1 f0/0
+        f1/1 = R1 f0/1
+        f1/2 = R1 f1/0
+        f1/3 = R3 f1/0
+        f1/4 = R4 f1/0
+        f1/5 = R5 f0/0
+        f1/6 = R6 f0/0
+        f1/7 = R7 f0/0
+        symbol = EtherSwitch router
+        x = -70.5
+        y = -270.5
+        z = 1.0
+    [[ROUTER R3]]
+        model = 3725
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = NM-16ESW
+        f1/0 = R2 f1/3
+        f1/1 = R8 f0/0
+        f1/2 = R9 f0/0
+        f1/3 = R10 f0/0
+        symbol = EtherSwitch router
+        x = -683.5
+        y = -265.5
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10101
+    [[3725]]
+        image = D:\gns\c3725-adventerprisek9-mz.124-15.T14.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        model = 3725
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        f0/0 = R2 f1/5
+        symbol = computer
+        x = -198.0
+        y = -64.0
+        z = 1.0
+    [[ROUTER R6]]
+        model = 3725
+        console = 2106
+        aux = 2506
+        cnfg = configs\R6.cfg
+        f0/0 = R2 f1/6
+        symbol = computer
+        x = -39.0
+        y = -62.0
+        z = 1.0
+    [[ROUTER R7]]
+        model = 3725
+        console = 2107
+        aux = 2507
+        cnfg = configs\R7.cfg
+        f0/0 = R2 f1/7
+        symbol = computer
+        x = 119.0
+        y = -72.0
+        z = 1.0
+    [[ROUTER R8]]
+        model = 3725
+        console = 2108
+        aux = 2508
+        cnfg = configs\R8.cfg
+        f0/0 = R3 f1/1
+        symbol = computer
+        x = -848.0
+        y = 82.0
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    [[NOTE 1]]
+        text = "vlan 210 = 10.0.0.0/8    f0/0 , f1/0  \nvlan 211= 11.0.0.0/8     f0/1 , f1/1\nvlan 212= 12.0.0.0/8     f1/0 , f1/2"
+        x = 34.0
+        y = -418.5
+    [[NOTE 2]]
+        text = "vlan 212\n"
+        x = 787.0
+        y = 127.5
+    [[NOTE 3]]
+        text = "vlan 212\n"
+        x = -436.0
+        y = 158.5
+    [[NOTE 4]]
+        text = "vlan 211"
+        x = 648.0
+        y = 147.5
+    [[NOTE 5]]
+        text = "vlan 211"
+        x = -51.0
+        y = -7.5
+    [[NOTE 6]]
+        text = "vlan 210"
+        x = -869.0
+        y = 150.5
+    [[NOTE 7]]
+        text = "vlan 210"
+        x = -207.0
+        y = -10.5
+    [[NOTE 8]]
+        text = "vlan 211"
+        x = -649.0
+        y = 156.5
+    [[NOTE 9]]
+        text = "vlan 212\n"
+        x = 107.0
+        y = -24.5
+    [[NOTE 10]]
+        text = "vlan 210"
+        x = 471.0
+        y = 152.5
+    [[NOTE 11]]
+        text = "OSPF 1 area 100"
+        x = -901.0
+        y = -482.5
+    [[NOTE 12]]
+        text = "f0/0"
+        x = -13.2937450084
+        y = -44.0415068014
+        interface = R13 f0/0
+    [[NOTE 13]]
+        text = "f0/0"
+        x = 2.79044719665
+        y = -41.0904155925
+        interface = R12 f0/0
+    [[NOTE 14]]
+        text = "f0/0"
+        x = 47.6542953463
+        y = -42.9119756662
+        interface = R11 f0/0
+    [[NOTE 15]]
+        text = "f0/0"
+        x = -18.9802980954
+        y = -43.9750416815
+        interface = R10 f0/0
+    [[NOTE 16]]
+        text = "f0/0"
+        x = 8.41736157493
+        y = -58.0598891807
+        interface = R9 f0/0
+    [[NOTE 17]]
+        text = "f0/0"
+        x = 38.802604965
+        y = -48.8776207663
+        interface = R8 f0/0
+    [[NOTE 18]]
+        text = "f0/0"
+        x = -33.1960665455
+        y = -34.3482353711
+        interface = R7 f0/0
+    [[NOTE 19]]
+        text = "f0/0"
+        x = -2.81090072066
+        y = -46.8523509376
+        interface = R6 f0/0
+    [[NOTE 20]]
+        text = "f0/0"
+        x = 56.4018852315
+        y = -37.2032702369
+        interface = R5 f0/0
+    [[NOTE 21]]
+        text = "f1/3"
+        x = 47.2937450084
+        y = 57.0415068014
+        interface = R4 f1/3
+    [[NOTE 22]]
+        text = "f1/2"
+        x = 18.2095528034
+        y = 77.0904155925
+        interface = R4 f1/2
+    [[NOTE 23]]
+        text = "f1/1"
+        x = -29.6542953463
+        y = 53.9119756662
+        interface = R4 f1/1
+    [[NOTE 24]]
+        text = "f1/0"
+        x = -66.3500560134
+        y = -13.9602074686
+        interface = R4 f1/0
+    [[NOTE 25]]
+        text = "f1/3"
+        x = 43.9802980954
+        y = 58.9750416815
+        interface = R3 f1/3
+    [[NOTE 26]]
+        text = "f1/2"
+        x = -8.41736157493
+        y = 73.0598891807
+        interface = R3 f1/2
+    [[NOTE 27]]
+        text = "f1/1"
+        x = -64.942083972
+        y = 41.602096613
+        interface = R3 f1/1
+    [[NOTE 28]]
+        text = "f1/0"
+        x = 64.6368254097
+        y = 15.2350803483
+        interface = R3 f1/0
+    [[NOTE 29]]
+        text = "f1/7"
+        x = 55.6568532364
+        y = 49.7785882969
+        interface = R2 f1/7
+    [[NOTE 30]]
+        text = "f1/6"
+        x = 14.8109007207
+        y = 63.8523509376
+        interface = R2 f1/6
+    [[NOTE 31]]
+        text = "f1/5"
+        x = -27.4018852315
+        y = 51.2032702369
+        interface = R2 f1/5
+    [[NOTE 32]]
+        text = "f1/4"
+        x = 65.3500560134
+        y = 26.9602074686
+        interface = R2 f1/4
+    [[NOTE 33]]
+        text = "f1/3"
+        x = -78.6368254097
+        y = 12.7649196517
+        interface = R2 f1/3
+    [[NOTE 34]]
+        text = "f1/2"
+        x = -89.8412218348
+        y = -50.938864313
+        interface = R2 f1/2
+    [[NOTE 35]]
+        text = "f1/1"
+        x = -139.876540717
+        y = -50.778584632
+        interface = R2 f1/1
+    [[NOTE 36]]
+        text = "f1/0"
+        x = -204.858881276
+        y = -50.3587244725
+        interface = R2 f1/0
+    [[NOTE 37]]
+        text = "f1/0"
+        x = -79.6234592833
+        y = 10.278584632
+        interface = R1 f1/0
+    [[NOTE 38]]
+        text = "f0/1"
+        x = -125.658778165
+        y = 10.438864313
+        interface = R1 f0/1
+    [[NOTE 39]]
+        text = "f0/0"
+        x = -179.641118724
+        y = 8.85872447251
+        interface = R1 f0/0

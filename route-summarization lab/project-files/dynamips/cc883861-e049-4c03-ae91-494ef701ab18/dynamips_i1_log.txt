@@ -1,0 +1,54 @@
+Jan 20 17:37:36.058 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Jan 20 17:37:36.058 HYPERVISOR: Started on IP = localhost, TCP port = 65455.
+Jan 20 17:37:36.372 HYPERVISOR: exec_cmd: hypervisor version 
+Jan 20 17:37:36.372 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips 
+Jan 20 17:37:36.387 GENERAL: working_dir=C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips
+Jan 20 17:37:36.387 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips\aae41229-213a-44e2-8e49-6e415f3ac2bd 
+Jan 20 17:37:36.387 GENERAL: working_dir=C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips\aae41229-213a-44e2-8e49-6e415f3ac2bd
+Jan 20 17:37:36.387 HYPERVISOR: exec_cmd: vm create R8 8 c1700 
+Jan 20 17:37:36.387 VM: VM R8 created.
+Jan 20 17:37:36.387 HYPERVISOR: exec_cmd: vm set_con_tcp_port R8 5007 
+Jan 20 17:37:36.387 HYPERVISOR: exec_cmd: c1700 get_mac_addr R8 
+Jan 20 17:37:36.387 HYPERVISOR: exec_cmd: vm set_exec_area R8 64 
+Jan 20 17:37:36.387 HYPERVISOR: exec_cmd: vm get_status R8 
+Jan 20 17:37:36.387 HYPERVISOR: exec_cmd: vm set_idle_pc R8 0x80358a60 
+Jan 20 17:37:36.387 HYPERVISOR: exec_cmd: vm set_ios R8 C:/Users/user/GNS3/images/IOS/c1700-adventerprisek9-mz.124-25d.image 
+Jan 20 17:37:36.387 HYPERVISOR: exec_cmd: c1700 set_iomem R8 5 
+Jan 20 17:37:36.402 HYPERVISOR: exec_cmd: c1700 set_mac_addr R8 d008.13cc.0000 
+Jan 20 17:37:36.402 HYPERVISOR: exec_cmd: vm set_nvram R8 128 
+Jan 20 17:37:36.402 HYPERVISOR: exec_cmd: vm set_ram R8 160 
+Jan 20 17:37:36.402 HYPERVISOR: exec_cmd: vm set_sparse_mem R8 1 
+Jan 20 17:37:50.095 HYPERVISOR: exec_cmd: vm create Ghost 0 c1700 
+Jan 20 17:37:50.095 VM: VM Ghost created.
+Jan 20 17:37:50.095 HYPERVISOR: exec_cmd: vm set_ios Ghost C:/Users/user/GNS3/images/IOS/c1700-adventerprisek9-mz.124-25d.image 
+Jan 20 17:37:50.095 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+Jan 20 17:37:50.103 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips\c1700-adventerprisek9-mz.124-25d.image-160.ghost 
+Jan 20 17:37:50.103 HYPERVISOR: exec_cmd: vm set_ram Ghost 160 
+Jan 20 17:37:50.103 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Jan 20 17:37:50.103 HYPERVISOR: exec_cmd: vm set_config Ghost configs\i0_startup-config.cfg 
+Jan 20 17:37:50.103 HYPERVISOR: exec_cmd: vm start Ghost 
+Jan 20 17:37:50.392 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Jan 20 17:37:50.392 HYPERVISOR: exec_cmd: vm stop Ghost 
+Jan 20 17:37:50.734 VM: VM Ghost shutdown.
+Jan 20 17:37:50.734 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+Jan 20 17:37:50.734 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+Jan 20 17:37:50.734 VM: VM Ghost destroyed.
+Jan 20 17:37:50.747 HYPERVISOR: exec_cmd: vm set_ghost_status R8 2 
+Jan 20 17:37:50.747 HYPERVISOR: exec_cmd: vm set_ghost_file R8 C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips\c1700-adventerprisek9-mz.124-25d.image-160.ghost 
+Jan 20 17:37:50.747 HYPERVISOR: exec_cmd: vm get_status R8 
+Jan 20 17:37:50.754 HYPERVISOR: exec_cmd: vm set_config R8 configs\i8_startup-config.cfg 
+Jan 20 17:37:50.754 HYPERVISOR: exec_cmd: vm start R8 
+Jan 20 17:37:50.754 GHOST: loaded ghost image C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips\c1700-adventerprisek9-mz.124-25d.image-160.ghost (fd=11) at addr=0xf0820000 (size=0xa000000)
+Jan 20 17:37:50.754 GHOST: loaded image C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips\c1700-adventerprisek9-mz.124-25d.image-160.ghost successfully.
+Jan 20 17:38:19.097 HYPERVISOR: exec_cmd: vm get_status R8 
+Jan 20 17:38:19.099 HYPERVISOR: exec_cmd: vm stop R8 
+Jan 20 17:38:19.102 GHOST: unloaded ghost image C:\Users\user\GNS3\LABS\route-summarization lab\project-files\dynamips\c1700-adventerprisek9-mz.124-25d.image-160.ghost (fd=11) at addr=0xf0820000 (size=0xa000000)
+Jan 20 17:38:19.343 VM: VM R8 shutdown.
+Jan 20 17:38:19.344 HYPERVISOR: exec_cmd: vm extract_config R8 
+Jan 20 17:38:19.604 HYPERVISOR: exec_cmd: vm get_status R8 
+Jan 20 17:38:19.606 HYPERVISOR: exec_cmd: vm extract_config R8 
+Jan 20 17:38:19.610 HYPERVISOR: exec_cmd: vm delete R8 
+Jan 20 17:38:19.610 VM: VM R8 destroyed.
+Jan 20 17:38:19.617 HYPERVISOR: exec_cmd: hypervisor stop 
+Jan 20 17:38:19.847 HYPERVISOR: Stopped.
+Jan 20 17:38:19.847 GENERAL: reset done.

@@ -1,0 +1,315 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10201
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x60796358
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        slot1 = PA-GE
+        g1/0 = R4 g2/0
+        slot2 = PA-GE
+        g2/0 = SW2 1
+        x = 43.0
+        y = -190.0
+        z = 1.0
+    [[ROUTER R6]]
+        console = 2106
+        aux = 2506
+        cnfg = configs\R6.cfg
+        slot1 = PA-GE
+        g1/0 = SW2 2
+        x = 508.0
+        y = -338.0
+        z = 1.0
+    [[ETHSW SW2]]
+        1 = access 1 R5 g2/0
+        2 = access 1 R6 g1/0
+        3 = access 1 R7 g1/0
+        x = 298.5
+        y = -186.0
+        z = 1.0
+[127.0.0.1:7203]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10301
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x60796358
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R7]]
+        console = 2107
+        aux = 2507
+        cnfg = configs\R7.cfg
+        slot1 = PA-GE
+        g1/0 = SW2 3
+        slot2 = PA-GE
+        g2/0 = SW3 1
+        x = 518.0
+        y = -87.0
+        z = 1.0
+    [[ROUTER R8]]
+        console = 2108
+        aux = 2508
+        cnfg = configs\R8.cfg
+        slot1 = PA-GE
+        g1/0 = SW3 2
+        x = 415.0
+        y = 249.0
+        z = 1.0
+    [[ETHSW SW3]]
+        1 = access 1 R7 g2/0
+        2 = access 1 R8 g1/0
+        3 = access 1 R9 g1/0
+        x = 520.5
+        y = 89.0
+        z = 1.0
+[127.0.0.1:7200]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10001
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x60796358
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-GE
+        g1/0 = SW1 1
+        x = -693.0
+        y = -337.0
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-GE
+        g1/0 = SW1 2
+        x = -696.0
+        y = -181.0
+        z = 1.0
+    [[ETHSW SW1]]
+        1 = access 1 R1 g1/0
+        2 = access 1 R2 g1/0
+        3 = access 1 R3 g1/0
+        4 = access 1 R4 g1/0
+        x = -467.5
+        y = -162.0
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10101
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x60796358
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = PA-GE
+        g1/0 = SW1 4
+        slot2 = PA-GE
+        g2/0 = R5 g1/0
+        x = -224.0
+        y = -176.0
+        z = 1.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = PA-GE
+        g1/0 = SW1 3
+        x = -693.0
+        y = -40.0
+        z = 1.0
+[127.0.0.1:7204]
+    workingdir = C:\Users\user\AppData\Local\Temp
+    udp = 10401
+    [[7200]]
+        image = C:\Users\user\GNS3\Images\IOS\c7200-a3jk9s-mz.124-25g.image
+        idlepc = 0x60796358
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R9]]
+        console = 2109
+        aux = 2509
+        cnfg = configs\R9.cfg
+        slot1 = PA-GE
+        g1/0 = SW3 3
+        x = 681.0
+        y = 262.0
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    [[NOTE 1]]
+        text = "192.168.0.0/26\n192.168.0.64/26"
+        x = -906.0
+        y = -375.5
+    [[NOTE 2]]
+        text = "172.16.16.0/23\n172.16.18.0/23\n172.16.20.0/23"
+        x = -898.0
+        y = -218.5
+    [[NOTE 3]]
+        text = "DR"
+        x = 451.0
+        y = -335.5
+    [[NOTE 4]]
+        text = "DR"
+        x = -615.0
+        y = -378.5
+    [[NOTE 5]]
+        text = "190.1.8.0/21\n190.1.16.0/21\n190.1.32.0/21"
+        x = -889.0
+        y = -78.5
+    [[NOTE 6]]
+        text = "BDR"
+        x = 463.0
+        y = -72.5
+    [[NOTE 7]]
+        text = "Area 121"
+        x = -496.0
+        y = -250.5
+    [[NOTE 8]]
+        text = "Area 123"
+        x = 278.0
+        y = -314.5
+    [[NOTE 9]]
+        text = "BDR"
+        x = -658.0
+        y = 35.5
+    [[NOTE 10]]
+        text = "Md5=cisco123"
+        x = -440.0
+        y = -107.5
+    [[NOTE 11]]
+        text = "Area 124"
+        x = 365.0
+        y = 75.5
+    [[NOTE 12]]
+        text = "Area 0"
+        x = -121.0
+        y = -246.5
+    [[NOTE 13]]
+        text = "154.167.210.0/24\n154.167.212.0/24\n154.167.214.0/24\n154.167.216.0/24ss"
+        x = 605.0
+        y = -344.5
+    [[NOTE 14]]
+        text = "3"
+        x = 71.5063700566
+        y = 33.4224371242
+        interface = SW2 3
+    [[NOTE 15]]
+        text = "2"
+        x = 68.1874647209
+        y = -7.05492680797
+        interface = SW2 2
+    [[NOTE 16]]
+        text = "1"
+        x = -4.49879820331
+        y = 16.3100682031
+        interface = SW2 1
+    [[NOTE 17]]
+        text = "3"
+        x = 61.9704060468
+        y = 45.988624572
+        interface = SW3 3
+    [[NOTE 18]]
+        text = "2"
+        x = 13.6862690553
+        y = 49.5285123779
+        interface = SW3 2
+    [[NOTE 19]]
+        text = "1"
+        x = 34.3240379359
+        y = -23.9827101786
+        interface = SW3 1
+    [[NOTE 20]]
+        text = "3"
+        x = 0.620648584581
+        y = 35.5813902683
+        interface = SW1 3
+    [[NOTE 21]]
+        text = "2"
+        x = -4.43680792124
+        y = 13.7524740131
+        interface = SW1 2
+    [[NOTE 22]]
+        text = "1"
+        x = 3.365204136
+        y = -7.81921272375
+        interface = SW1 1
+    [[NOTE 23]]
+        text = "4"
+        x = 75.4779800083
+        y = 14.6729301242
+        interface = SW1 4
+    [[NOTE 24]]
+        text = "g1/0"
+        x = 6.52959395323
+        y = -7.98862457198
+        interface = R9 g1/0
+    [[NOTE 25]]
+        text = "g1/0"
+        x = 54.8137309447
+        y = -11.5285123779
+        interface = R8 g1/0
+    [[NOTE 26]]
+        text = "g1/0"
+        x = 67.8793514154
+        y = 2.41860973169
+        interface = R3 g1/0
+    [[NOTE 27]]
+        text = "g1/0"
+        x = 72.9368079212
+        y = 24.2475259869
+        interface = R2 g1/0
+    [[NOTE 28]]
+        text = "g1/0"
+        x = 65.134795864
+        y = 45.8192127238
+        interface = R1 g1/0
+    [[NOTE 29]]
+        text = "g2/0"
+        x = 34.1759620641
+        y = 61.9827101786
+        interface = R7 g2/0
+    [[NOTE 30]]
+        text = "g1/0"
+        x = -36.0063700566
+        y = -35.4224371242
+        interface = R7 g1/0
+    [[NOTE 31]]
+        text = "g1/0"
+        x = 0.312535279113
+        y = 45.054926808
+        interface = R6 g1/0
+    [[NOTE 32]]
+        text = "g2/0"
+        x = 72.9987982033
+        y = 21.6899317969
+        interface = R5 g2/0
+    [[NOTE 33]]
+        text = "g1/0"
+        x = -6.94512568109
+        y = 24.094500972
+        interface = R5 g1/0
+    [[NOTE 34]]
+        text = "g2/0"
+        x = 72.9451256811
+        y = 19.905499028
+        interface = R4 g2/0
+    [[NOTE 35]]
+        text = "g1/0"
+        x = -6.97798000831
+        y = 23.3270698758
+        interface = R4 g1/0

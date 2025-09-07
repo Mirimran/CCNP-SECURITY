@@ -1,0 +1,247 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = c:\users\imran\appdata\local\temp\GNS3_76klw3\working
+    udp = 10201
+    [[7200]]
+        image = D:\gns\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R4 f1/1
+        x = 720.0
+        y = -150.0
+        z = 1.0
+[127.0.0.1:7200]
+    workingdir = c:\users\imran\appdata\local\temp\GNS3_76klw3\working
+    udp = 10001
+    [[7200]]
+        image = D:\gns\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R2 f1/0
+        x = -771.0
+        y = -152.0
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R1 f1/0
+        f1/1 = R3 f1/0
+        x = -298.0
+        y = -156.0
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = c:\users\imran\appdata\local\temp\GNS3_76klw3\working
+    udp = 10101
+    [[7200]]
+        image = D:\gns\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R3 f1/1
+        f1/1 = R5 f1/0
+        x = 137.0
+        y = -153.0
+        z = 1.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R2 f1/1
+        f1/1 = R4 f1/0
+        x = -84.0
+        y = -356.0
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    [[NOTE 1]]
+        text = "# Mpls Ldp Router-ID loo1\n# Mpls label range 500 600\n# Mpls ip (LL)\n\n# int f1/0\n      Mpls ip"
+        x = 109.0
+        y = 95.5
+    [[NOTE 2]]
+        text = "# Mpls Ldp Router-ID loo1\n# Mpls label range 300 400\n# Mpls ip (LL)\n\n# int f1/0\n     Mpls ip \n# int f1/1\n     Mpls ip"
+        x = -485.0
+        y = 101.5
+    [[NOTE 3]]
+        text = "# Mpls Ldp Router-ID loo1\n# Mpls label range 100  200\n# Mpls ip (LL)\n\n# int f1/1\n      Mpls ip (RL)"
+        x = -894.0
+        y = 106.5
+    [[NOTE 4]]
+        text = "R4"
+        x = 227.0
+        y = 53.5
+    [[NOTE 5]]
+        text = "R3"
+        x = -358.0
+        y = 64.5
+    [[NOTE 6]]
+        text = "R2"
+        x = -866.0
+        y = 68.5
+    [[NOTE 7]]
+        text = "P"
+        x = -63.0
+        y = -342.5
+    [[NOTE 8]]
+        text = "CE"
+        x = 743.0
+        y = -134.5
+    [[NOTE 9]]
+        text = "PE"
+        x = 152.0
+        y = -139.5
+    [[NOTE 10]]
+        text = "PE"
+        x = -278.0
+        y = -138.5
+    [[NOTE 11]]
+        text = "CE"
+        x = -754.0
+        y = -135.5
+    [[NOTE 12]]
+        text = "R  5.0.0.0/8"
+        x = -886.0
+        y = -97.5
+    [[NOTE 13]]
+        text = "B  5.0.0.0/8"
+        x = -419.0
+        y = -48.5
+    [[NOTE 14]]
+        text = "R 5.0.0.0/8"
+        x = 177.0
+        y = -43.5
+    [[NOTE 15]]
+        text = "R 1.0.0.0/8"
+        x = 665.0
+        y = -83.5
+    [[NOTE 16]]
+        text = "B 1.0.0.0/8"
+        x = 182.0
+        y = -81.5
+    [[NOTE 17]]
+        text = "R 1.0.0.0/8"
+        x = -421.0
+        y = -82.5
+    [[NOTE 18]]
+        text = "1) Int\n2) IGP\n3) MP-BGP\n4) Mpls"
+        x = -83.0
+        y = -250.5
+    [[NOTE 19]]
+        text = "4.0.0.0/8"
+        x = 33.0
+        y = -144.5
+    [[NOTE 20]]
+        text = "3.0.0.0/8"
+        x = -95.0
+        y = -407.5
+    [[NOTE 21]]
+        text = "2.0.0.0/8"
+        x = -227.0
+        y = -136.5
+    [[NOTE 22]]
+        text = "5.0.0.0/8"
+        x = 798.0
+        y = -149.5
+    [[NOTE 23]]
+        text = "1.0.0.0/8"
+        x = -884.0
+        y = -150.5
+    [[NOTE 24]]
+        text = "45.0.0.0/8"
+        x = 373.0
+        y = -158.5
+    [[NOTE 25]]
+        text = "34.0.0.0/8"
+        x = 42.0
+        y = -274.5
+    [[NOTE 26]]
+        text = "23.0.0.0/8"
+        x = -246.0
+        y = -273.5
+    [[NOTE 27]]
+        text = "12.0.0.0/8"
+        x = -574.0
+        y = -167.5
+    [[NOTE 28]]
+        text = "IBM-KRL"
+        x = 788.0
+        y = -237.5
+    [[NOTE 29]]
+        text = "IBM-DEL"
+        x = -883.0
+        y = -240.5
+    [[NOTE 30]]
+        text = "f1/0"
+        x = -51.9994704259
+        y = 19.7941708211
+        interface = R5 f1/0
+    [[NOTE 31]]
+        text = "f1/1"
+        x = 72.9994704259
+        y = 22.2058291789
+        interface = R4 f1/1
+    [[NOTE 32]]
+        text = "f1/0"
+        x = -36.4584848904
+        y = -15.0591512794
+        interface = R4 f1/0
+    [[NOTE 33]]
+        text = "f1/1"
+        x = 69.4584848904
+        y = 33.0591512794
+        interface = R3 f1/1
+    [[NOTE 34]]
+        text = "f1/0"
+        x = -51.2240393785
+        y = 38.3121863351
+        interface = R3 f1/0
+    [[NOTE 35]]
+        text = "f1/1"
+        x = 62.2240393785
+        y = -5.31218633508
+        interface = R2 f1/1
+    [[NOTE 36]]
+        text = "f1/0"
+        x = -49.9985697749
+        y = 21.3382542899
+        interface = R2 f1/0
+    [[NOTE 37]]
+        text = "f1/0"
+        x = 72.9985697749
+        y = 21.6617457101
+        interface = R1 f1/0
+    [[SHAPE 1]]
+        type = rectangle
+        x = 716.0
+        y = -208.0
+        width = 200.0
+        height = 100.0
+    [[SHAPE 2]]
+        type = rectangle
+        x = -916.0
+        y = -208.0
+        width = 200.0
+        height = 100.0
+    [[SHAPE 3]]
+        type = rectangle
+        x = -296.0
+        y = -357.0
+        width = 500.0
+        height = 246.0

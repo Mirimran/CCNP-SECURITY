@@ -1,0 +1,59 @@
+Jan 23 22:49:03.029 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Jan 23 22:49:03.029 HYPERVISOR: Started on IP = localhost, TCP port = 61530.
+Jan 23 22:49:03.529 HYPERVISOR: exec_cmd: hypervisor version 
+Jan 23 22:49:03.533 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\LABS\passive interface\project-files\dynamips 
+Jan 23 22:49:03.535 GENERAL: working_dir=C:\Users\user\GNS3\LABS\passive interface\project-files\dynamips
+Jan 23 22:49:03.535 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\LABS\passive interface\project-files\dynamips\39502f35-ac22-4507-98bd-b5342fa05741 
+Jan 23 22:49:03.537 GENERAL: working_dir=C:\Users\user\GNS3\LABS\passive interface\project-files\dynamips\39502f35-ac22-4507-98bd-b5342fa05741
+Jan 23 22:49:03.537 HYPERVISOR: exec_cmd: vm create R3 3 c7200 
+Jan 23 22:49:03.541 VM: VM R3 created.
+Jan 23 22:49:03.544 HYPERVISOR: exec_cmd: vm set_con_tcp_port R3 5008 
+Jan 23 22:49:03.546 HYPERVISOR: exec_cmd: c7200 get_mac_addr R3 
+Jan 23 22:49:03.548 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 22:49:03.549 HYPERVISOR: exec_cmd: vm slot_add_binding R3 0 0 C7200-IO-FE 
+Jan 23 22:49:03.552 HYPERVISOR: exec_cmd: vm set_disk0 R3 0 
+Jan 23 22:49:03.553 HYPERVISOR: exec_cmd: vm set_exec_area R3 64 
+Jan 23 22:49:03.557 HYPERVISOR: exec_cmd: vm set_ios R3 C:/Users/user/GNS3/images/IOS/c7200-advipservicesk9-mz.152-4.S5.image 
+Jan 23 22:49:03.561 HYPERVISOR: exec_cmd: c7200 set_mac_addr R3 ca03.3530.0000 
+Jan 23 22:49:03.561 HYPERVISOR: exec_cmd: vm set_nvram R3 512 
+Jan 23 22:49:03.561 HYPERVISOR: exec_cmd: vm set_ram R3 512 
+Jan 23 22:49:03.561 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 22:49:03.568 HYPERVISOR: exec_cmd: vm slot_remove_binding R3 0 0 
+Jan 23 22:49:03.570 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 22:49:03.572 HYPERVISOR: exec_cmd: vm slot_add_binding R3 0 0 C7200-IO-GE-E 
+Jan 23 22:49:03.576 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 22:49:03.576 HYPERVISOR: exec_cmd: vm slot_add_binding R3 1 0 PA-GE 
+Jan 23 22:49:03.578 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 22:49:03.578 HYPERVISOR: exec_cmd: vm slot_add_binding R3 2 0 PA-GE 
+Jan 23 22:49:03.578 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 22:49:03.578 HYPERVISOR: exec_cmd: vm slot_add_binding R3 3 0 PA-4E 
+Jan 23 22:49:03.578 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 22:49:03.578 HYPERVISOR: exec_cmd: vm slot_add_binding R3 4 0 PA-8T 
+Jan 23 22:49:03.578 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 22:49:03.578 HYPERVISOR: exec_cmd: vm slot_add_binding R3 5 0 PA-4E 
+Jan 23 22:49:03.583 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 22:49:03.583 HYPERVISOR: exec_cmd: vm slot_add_binding R3 6 0 PA-8E 
+Jan 23 22:49:13.362 HYPERVISOR: exec_cmd: nio create_udp udp-c3c852ec-1f53-4a37-bb5d-16825a1e5838 10010 127.0.0.1 10011 
+Jan 23 22:49:13.638 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3 0 0 udp-c3c852ec-1f53-4a37-bb5d-16825a1e5838 
+Jan 23 22:49:13.641 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 22:51:04.236 HYPERVISOR: exec_cmd: vm set_ghost_status R3 2 
+Jan 23 22:51:04.241 HYPERVISOR: exec_cmd: vm set_ghost_file R3 C:\Users\user\GNS3\LABS\passive interface\project-files\dynamips\c7200-advipservicesk9-mz.152-4.S5.image-512.ghost 
+Jan 23 22:51:04.243 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 22:51:04.249 HYPERVISOR: exec_cmd: vm set_config R3 configs\i3_startup-config.cfg configs\i3_private-config.cfg 
+Jan 23 22:51:04.249 HYPERVISOR: exec_cmd: vm start R3 
+Jan 23 22:51:34.582 HYPERVISOR: exec_cmd: vm extract_config R3 
+Jan 23 23:03:34.818 HYPERVISOR: exec_cmd: vm extract_config R3 
+Jan 23 23:04:04.840 HYPERVISOR: exec_cmd: vm extract_config R3 
+Jan 23 23:30:07.023 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 23:30:07.023 HYPERVISOR: exec_cmd: vm stop R3 
+Jan 23 23:30:07.163 VM: VM R3 shutdown.
+Jan 23 23:30:07.172 HYPERVISOR: exec_cmd: vm extract_config R3 
+Jan 23 23:31:58.165 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 23:31:58.166 HYPERVISOR: exec_cmd: vm extract_config R3 
+Jan 23 23:31:58.680 HYPERVISOR: exec_cmd: vm get_status R3 
+Jan 23 23:31:58.682 HYPERVISOR: exec_cmd: vm extract_config R3 
+Jan 23 23:31:58.688 HYPERVISOR: exec_cmd: vm delete R3 
+Jan 23 23:31:58.688 VM: VM R3 destroyed.
+Jan 23 23:31:58.697 HYPERVISOR: exec_cmd: hypervisor stop 
+Jan 23 23:31:59.095 HYPERVISOR: Stopped.
+Jan 23 23:31:59.095 GENERAL: reset done.

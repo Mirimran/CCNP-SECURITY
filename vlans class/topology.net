@@ -1,0 +1,157 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7200]
+    workingdir = C:\Users\Imran\AppData\Local\Temp
+    udp = 10001
+    [[3745]]
+        image = D:\gns\c3745-adventerprisek9-mz.124-25d.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER SW]]
+        model = 3745
+        console = 2104
+        aux = 2504
+        cnfg = configs\SW.cfg
+        slot1 = NM-16ESW
+        f1/0 = R2 f0/0
+        f1/1 = R3 f0/0
+        f1/2 = R1 f0/0
+        f1/3 = R1 f0/1
+        symbol = EtherSwitch router
+        x = -578.5
+        y = -187.5
+        z = 1.0
+        hx = 146.5
+        hy = 718.0
+    [[ROUTER R1]]
+        model = 3745
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        f0/0 = SW f1/2
+        f0/1 = SW f1/3
+        x = -585.0
+        y = -401.0
+        z = 1.0
+    [[ROUTER R2]]
+        model = 3745
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        f0/0 = SW f1/0
+        symbol = computer
+        x = -793.0
+        y = -53.0
+        z = 1.0
+    [[ROUTER R3]]
+        model = 3745
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        f0/0 = SW f1/1
+        symbol = computer
+        x = -353.0
+        y = -39.0
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    [[NOTE 1]]
+        text = "Sh arp"
+        x = -684.0
+        y = 27.5
+    [[NOTE 2]]
+        text = "Port-mac-Binding"
+        x = -347.0
+        y = -230.5
+    [[NOTE 3]]
+        text = "IP-Mac-Binding"
+        x = -748.0
+        y = 91.5
+    [[NOTE 4]]
+        text = "SH mac-address-table ( mac-address-table aging-time  xxxx (Sec))"
+        x = -354.0
+        y = -258.5
+    [[NOTE 5]]
+        text = "Arp-cache-table"
+        x = -715.0
+        y = 48.5
+    [[NOTE 6]]
+        text = "11.0.0.3"
+        x = -361.0
+        y = 27.5
+    [[NOTE 7]]
+        text = "11.0.0.1"
+        x = -537.0
+        y = -295.5
+    [[NOTE 8]]
+        text = "10.0.0.1"
+        x = -645.0
+        y = -313.5
+    [[NOTE 9]]
+        text = "10.0.0.2"
+        x = -800.0
+        y = 9.5
+    [[NOTE 10]]
+        text = "Vlan 20\n11.0.0.0/8"
+        x = -480.0
+        y = -203.5
+    [[NOTE 11]]
+        text = "Vlan 10\n10.0.0.0/8"
+        x = -741.0
+        y = -199.5
+    [[NOTE 12]]
+        text = "-> Router = 37xx\n-> Sh Vlan-switch"
+        x = 348.0
+        y = -402.5
+    [[NOTE 13]]
+        text = "f1/3"
+        x = 48.6859904168
+        y = -37.4763117783
+        interface = SW f1/3
+    [[NOTE 14]]
+        text = "f1/2"
+        x = -48.3139555007
+        y = -30.4995673407
+        interface = SW f1/2
+    [[NOTE 15]]
+        text = "f1/1"
+        x = 40.8150418524
+        y = 60.6383826503
+        interface = SW f1/1
+    [[NOTE 16]]
+        text = "f1/0"
+        x = -45.6215286908
+        y = 57.9268664147
+        interface = SW f1/0
+    [[NOTE 17]]
+        text = "f0/0"
+        x = -39.1438023155
+        y = 4.82702168711
+        interface = R3 f0/0
+    [[NOTE 18]]
+        text = "f0/0"
+        x = 73.9019108635
+        y = 1.46641698158
+        interface = R2 f0/0
+    [[NOTE 19]]
+        text = "f0/1"
+        x = 51.8139014183
+        y = 54.0228229031
+        interface = R1 f0/1
+    [[NOTE 20]]
+        text = "f0/0"
+        x = -31.1860444993
+        y = 50.9995673407
+        interface = R1 f0/0
+    [[SHAPE 1]]
+        type = rectangle
+        x = -359.0
+        y = -227.0
+        width = 200.0
+        height = 100.0
+    [[SHAPE 2]]
+        type = rectangle
+        x = -767.0
+        y = 85.0
+        width = 200.0
+        height = 100.0

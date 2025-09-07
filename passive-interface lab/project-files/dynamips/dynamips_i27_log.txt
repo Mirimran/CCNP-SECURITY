@@ -1,0 +1,41 @@
+Jan 30 18:59:16.382 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Jan 30 18:59:16.382 HYPERVISOR: Started on IP = localhost, TCP port = 59511.
+Jan 30 18:59:16.881 HYPERVISOR: exec_cmd: hypervisor version 
+Jan 30 18:59:16.881 HYPERVISOR: exec_cmd: hypervisor working_dir D:\LABS\passive-interface lab\project-files\dynamips 
+Jan 30 18:59:16.881 GENERAL: working_dir=D:\LABS\passive-interface lab\project-files\dynamips
+Jan 30 18:59:16.881 HYPERVISOR: exec_cmd: hypervisor working_dir D:\LABS\passive-interface lab\project-files\dynamips\16de5caf-c708-441c-a259-b34fe8af5f60 
+Jan 30 18:59:16.881 GENERAL: working_dir=D:\LABS\passive-interface lab\project-files\dynamips\16de5caf-c708-441c-a259-b34fe8af5f60
+Jan 30 18:59:16.881 HYPERVISOR: exec_cmd: vm create R14 14 c7200 
+Jan 30 18:59:16.881 VM: VM R14 created.
+Jan 30 18:59:16.896 HYPERVISOR: exec_cmd: vm set_con_tcp_port R14 5019 
+Jan 30 18:59:16.896 HYPERVISOR: exec_cmd: c7200 get_mac_addr R14 
+Jan 30 18:59:16.896 HYPERVISOR: exec_cmd: vm get_status R14 
+Jan 30 18:59:16.896 HYPERVISOR: exec_cmd: vm slot_add_binding R14 0 0 C7200-IO-FE 
+Jan 30 18:59:16.896 HYPERVISOR: exec_cmd: vm set_disk0 R14 0 
+Jan 30 18:59:16.896 HYPERVISOR: exec_cmd: vm set_exec_area R14 64 
+Jan 30 18:59:16.896 HYPERVISOR: exec_cmd: vm set_ios R14 C:/Users/user/GNS3/images/IOS/c7200-advipservicesk9-mz.152-4.S5.image 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: c7200 set_mac_addr R14 ca0e.3f78.0000 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm set_nvram R14 512 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm set_ram R14 512 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm get_status R14 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm slot_remove_binding R14 0 0 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm get_status R14 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm slot_add_binding R14 0 0 C7200-IO-GE-E 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm get_status R14 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm slot_add_binding R14 1 0 PA-GE 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm get_status R14 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm slot_add_binding R14 2 0 PA-GE 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm get_status R14 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm slot_add_binding R14 3 0 PA-4E 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm get_status R14 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm slot_add_binding R14 4 0 PA-8T 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm get_status R14 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm slot_add_binding R14 5 0 PA-4E 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm get_status R14 
+Jan 30 18:59:16.899 HYPERVISOR: exec_cmd: vm slot_add_binding R14 6 0 PA-8E 
+Jan 30 18:59:23.234 HYPERVISOR: exec_cmd: nio create_udp udp-65cccf87-ab31-478f-9048-461718b3c0aa 10066 127.0.0.1 10067 
+Jan 30 18:59:24.087 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R14 0 0 udp-65cccf87-ab31-478f-9048-461718b3c0aa 
+Jan 30 18:59:24.087 HYPERVISOR: exec_cmd: vm get_status R14 
+Jan 30 19:00:17.704 HYPERVISOR: Stopped.
+Jan 30 19:00:17.705 VM: VM R14 destroyed.
+Jan 30 19:00:17.713 GENERAL: reset done.

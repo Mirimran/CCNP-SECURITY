@@ -1,0 +1,19 @@
+Jan 23 23:33:02.938 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Jan 23 23:33:02.938 HYPERVISOR: Started on IP = localhost, TCP port = 62474.
+Jan 23 23:33:03.441 HYPERVISOR: exec_cmd: hypervisor version 
+Jan 23 23:33:03.441 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\LABS\passive-interface lab\project-files\dynamips 
+Jan 23 23:33:03.444 GENERAL: working_dir=C:\Users\user\GNS3\LABS\passive-interface lab\project-files\dynamips
+Jan 23 23:33:03.444 HYPERVISOR: exec_cmd: ethsw create Switch6 
+Jan 23 23:33:13.142 HYPERVISOR: exec_cmd: nio create_udp udp-4af0335b-4723-4923-885c-b97635f835cb 10045 127.0.0.1 10044 
+Jan 23 23:33:13.142 HYPERVISOR: exec_cmd: ethsw add_nio Switch6 udp-4af0335b-4723-4923-885c-b97635f835cb 
+Jan 23 23:33:13.173 HYPERVISOR: exec_cmd: ethsw set_access_port Switch6 udp-4af0335b-4723-4923-885c-b97635f835cb 1 
+Jan 23 23:33:14.813 HYPERVISOR: exec_cmd: nio create_udp udp-0ef2d6a6-0fba-4632-955a-d7ff243e8a19 10065 127.0.0.1 10064 
+Jan 23 23:33:14.822 HYPERVISOR: exec_cmd: ethsw add_nio Switch6 udp-0ef2d6a6-0fba-4632-955a-d7ff243e8a19 
+Jan 23 23:33:14.844 HYPERVISOR: exec_cmd: ethsw set_access_port Switch6 udp-0ef2d6a6-0fba-4632-955a-d7ff243e8a19 1 
+Jan 23 23:33:15.163 HYPERVISOR: exec_cmd: nio create_udp udp-97368c92-4e88-4f94-929a-404fd49a7ea5 10069 127.0.0.1 10068 
+Jan 23 23:33:15.163 HYPERVISOR: exec_cmd: ethsw add_nio Switch6 udp-97368c92-4e88-4f94-929a-404fd49a7ea5 
+Jan 23 23:33:15.178 HYPERVISOR: exec_cmd: ethsw set_access_port Switch6 udp-97368c92-4e88-4f94-929a-404fd49a7ea5 1 
+Jan 23 23:35:00.081 HYPERVISOR: exec_cmd: ethsw delete Switch6 
+Jan 23 23:35:00.157 HYPERVISOR: exec_cmd: hypervisor stop 
+Jan 23 23:35:00.218 HYPERVISOR: Stopped.
+Jan 23 23:35:00.218 GENERAL: reset done.

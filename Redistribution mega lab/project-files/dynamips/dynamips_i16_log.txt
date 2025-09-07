@@ -1,0 +1,37 @@
+Apr 13 00:03:13.709 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Apr 13 00:03:13.709 HYPERVISOR: Started on IP = localhost, TCP port = 55123.
+Apr 13 00:03:14.209 HYPERVISOR: exec_cmd: hypervisor version 
+Apr 13 00:03:14.209 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\Projects\Redistribution mega lab\project-files\dynamips 
+Apr 13 00:03:14.209 GENERAL: working_dir=C:\Users\user\GNS3\Projects\Redistribution mega lab\project-files\dynamips
+Apr 13 00:03:14.209 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\user\GNS3\Projects\Redistribution mega lab\project-files\dynamips\c0d2619d-a049-4f9c-9c6b-9271993a1d53 
+Apr 13 00:03:14.209 GENERAL: working_dir=C:\Users\user\GNS3\Projects\Redistribution mega lab\project-files\dynamips\c0d2619d-a049-4f9c-9c6b-9271993a1d53
+Apr 13 00:03:14.209 HYPERVISOR: exec_cmd: vm create R16 16 c7200 
+Apr 13 00:03:14.209 VM: VM R16 created.
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm set_con_tcp_port R16 5015 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: c7200 get_mac_addr R16 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm get_status R16 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm slot_add_binding R16 0 0 C7200-IO-FE 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm set_disk0 R16 0 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm set_exec_area R16 64 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm set_ios R16 C:/Users/user/GNS3/images/IOS/c7200-advipservicesk9-mz.152-4.S5.image 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: c7200 set_mac_addr R16 ca10.1ff0.0000 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm set_nvram R16 512 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm set_ram R16 512 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm get_status R16 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm slot_add_binding R16 1 0 PA-FE-TX 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm get_status R16 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm slot_add_binding R16 2 0 PA-FE-TX 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm get_status R16 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm slot_add_binding R16 3 0 PA-FE-TX 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm get_status R16 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm slot_add_binding R16 4 0 PA-FE-TX 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm get_status R16 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm slot_add_binding R16 5 0 PA-FE-TX 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm get_status R16 
+Apr 13 00:03:14.224 HYPERVISOR: exec_cmd: vm slot_add_binding R16 6 0 PA-FE-TX 
+Apr 13 00:03:39.072 HYPERVISOR: exec_cmd: nio create_udp udp-90a88e61-2921-4627-8125-ac1d8df6c618 10104 127.0.0.1 10105 
+Apr 13 00:03:39.337 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R16 0 0 udp-90a88e61-2921-4627-8125-ac1d8df6c618 
+Apr 13 00:03:39.337 HYPERVISOR: exec_cmd: vm get_status R16 
+Apr 13 00:03:39.444 HYPERVISOR: exec_cmd: nio create_udp udp-68a1a8fc-0fb6-4704-b06b-b85f503b6f77 10108 127.0.0.1 10109 
+Apr 13 00:03:39.444 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R16 1 0 udp-68a1a8fc-0fb6-4704-b06b-b85f503b6f77 
+Apr 13 00:03:39.444 HYPERVISOR: exec_cmd: vm get_status R16 
